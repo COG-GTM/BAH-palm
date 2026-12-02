@@ -311,6 +311,8 @@ model ChatMessageCitation {
   message         ChatMessage    @relation(fields: [chatMessageId], references: [id], onDelete: Cascade)
   knowledgeBase   KnowledgeBase? @relation(fields: [knowledgeBaseId], references: [id], onDelete: Cascade)
   document        Document?      @relation(fields: [documentId], references: [id], onDelete: Cascade)
+
+  @@index([chatMessageId])
 }
 
 model ChatMessageFollowUp {
@@ -320,6 +322,8 @@ model ChatMessageFollowUp {
   message       ChatMessage @relation(fields: [chatMessageId], references: [id], onDelete: Cascade)
   createdAt     DateTime    @default(now()) @db.Timestamptz
   updatedAt     DateTime    @updatedAt @db.Timestamptz
+
+  @@index([chatMessageId])
 }
 
 model ChatArtifact {
@@ -330,6 +334,8 @@ model ChatArtifact {
   chatMessageId String      @db.Uuid
   message       ChatMessage @relation(fields: [chatMessageId], references: [id], onDelete: Cascade)
   createdAt     DateTime    @default(now()) @db.Timestamptz
+
+  @@index([chatMessageId])
 }
 
 model SystemConfig {
