@@ -2,6 +2,9 @@ name: Run Unit Tests
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
   pull_request:
     paths-ignore:
       - '.github/**'
@@ -11,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
       - name: Setup node
         uses: actions/setup-node@v4
         with:
@@ -19,9 +22,9 @@ jobs:
       - name: Get node version
         id: node
         run: |
-          echo "::set-output name=version::$(node -v)"
+          echo "version=$(node -v)" >> "$GITHUB_OUTPUT"
       - name: Get node_modules cache
-        uses: actions/cache@v3.0.2
+        uses: actions/cache@v4
         id: node_modules
         with:
           path: |
