@@ -67,6 +67,7 @@
     "pg": "^8.11.3",
     "postcss": "^8.5.18",
     "prisma": "^6.8.2",
+    "proxy-agent": "^8.0.3",
     "puppeteer": "^25.19.0",
     "react": "^19.0.0",
     "react-cookie": "^7.2.1",

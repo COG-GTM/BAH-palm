@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "version": 1,
-  "serialNumber": "urn:uuid:37f80a72-c329-4339-9ff0-31e0f0b25d7b",
+  "serialNumber": "urn:uuid:00312cc4-d89f-4225-a0d5-103adc007c6d",
   "metadata": {
-    "timestamp": "2026-12-15T19:49:29.539Z",
+    "timestamp": "2026-12-15T19:54:31.499Z",
     "tools": {
       "components": [
         {
@@ -6234,6 +6234,51 @@
               "value": "node_modules/@typespec/ts-http-runtime/node_modules/https-proxy-agent"
             }
           ]
+        },
+        {
+          "type": "library",
+          "name": "agent-base",
+          "version": "7.1.3",
+          "bom-ref": "@typespec/ts-http-runtime@0.2.2|agent-base@7.1.3",
+          "author": "Nathan Rajlich",
+          "description": "Turn a function into an `http.Agent` instance",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/agent-base@7.1.3#packages/agent-base",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/agent-base",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/agent-base/-/agent-base-7.1.3.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/@typespec/ts-http-runtime/node_modules/agent-base"
+            }
+          ]
         }
       ]
     },
@@ -6280,50 +6325,52 @@
           "name": "cdx:npm:package:path",
           "value": "node_modules/http-proxy-agent"
         }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "agent-base",
-      "version": "7.1.3",
-      "bom-ref": "agent-base@7.1.3",
-      "author": "Nathan Rajlich",
-      "description": "Turn a function into an `http.Agent` instance",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
       ],
-      "purl": "pkg:npm/agent-base@7.1.3#packages/agent-base",
-      "externalReferences": [
+      "components": [
         {
-          "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/agent-base",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://github.com/TooTallNate/proxy-agents#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/TooTallNate/proxy-agents/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/agent-base/-/agent-base-7.1.3.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/agent-base"
+          "type": "library",
+          "name": "agent-base",
+          "version": "7.1.3",
+          "bom-ref": "http-proxy-agent@7.0.2|agent-base@7.1.3",
+          "author": "Nathan Rajlich",
+          "description": "Turn a function into an `http.Agent` instance",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/agent-base@7.1.3#packages/agent-base",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/agent-base",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/agent-base/-/agent-base-7.1.3.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/http-proxy-agent/node_modules/agent-base"
+            }
+          ]
         }
       ]
     },
@@ -24531,50 +24578,97 @@
           "name": "cdx:npm:package:path",
           "value": "node_modules/proxy-chain"
         }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "socks-proxy-agent",
-      "version": "8.0.5",
-      "bom-ref": "socks-proxy-agent@8.0.5",
-      "author": "Nathan Rajlich",
-      "description": "A SOCKS proxy `http.Agent` implementation for HTTP and HTTPS",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
       ],
-      "purl": "pkg:npm/socks-proxy-agent@8.0.5#packages/socks-proxy-agent",
-      "externalReferences": [
+      "components": [
         {
-          "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/socks-proxy-agent",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+          "type": "library",
+          "name": "socks-proxy-agent",
+          "version": "8.0.5",
+          "bom-ref": "proxy-chain@2.7.1|socks-proxy-agent@8.0.5",
+          "author": "Nathan Rajlich",
+          "description": "A SOCKS proxy `http.Agent` implementation for HTTP and HTTPS",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/socks-proxy-agent@8.0.5#packages/socks-proxy-agent",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/socks-proxy-agent",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/socks-proxy-agent/-/socks-proxy-agent-8.0.5.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/proxy-chain/node_modules/socks-proxy-agent"
+            }
+          ]
         },
         {
-          "url": "https://github.com/TooTallNate/proxy-agents#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/TooTallNate/proxy-agents/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/socks-proxy-agent/-/socks-proxy-agent-8.0.5.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/socks-proxy-agent"
+          "type": "library",
+          "name": "agent-base",
+          "version": "7.1.3",
+          "bom-ref": "proxy-chain@2.7.1|agent-base@7.1.3",
+          "author": "Nathan Rajlich",
+          "description": "Turn a function into an `http.Agent` instance",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/agent-base@7.1.3#packages/agent-base",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/agent-base",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/agent-base/-/agent-base-7.1.3.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/proxy-chain/node_modules/agent-base"
+            }
+          ]
         }
       ]
     },
@@ -24615,96 +24709,6 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/socks"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "ip-address",
-      "version": "10.7.7",
-      "bom-ref": "ip-address@10.7.7",
-      "author": "Beau Gunderson",
-      "description": "A library for parsing IPv4 and IPv6 IP addresses in node and the browser.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/ip-address@10.7.7",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/beaugunderson/ip-address.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/beaugunderson/ip-address#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/beaugunderson/ip-address/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/ip-address/-/ip-address-10.7.7.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/ip-address"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "smart-buffer",
-      "version": "4.2.0",
-      "bom-ref": "smart-buffer@4.2.0",
-      "author": "Josh Glazebrook",
-      "description": "smart-buffer is a Buffer wrapper that adds automatic read & write offset tracking, string operations, data insertions, and more.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/smart-buffer@4.2.0",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/JoshGlazebrook/smart-buffer.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/JoshGlazebrook/smart-buffer/",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/JoshGlazebrook/smart-buffer/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/smart-buffer/-/smart-buffer-4.2.0.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/smart-buffer"
         }
       ]
     },
@@ -28609,6 +28613,51 @@
             {
               "name": "cdx:npm:package:path",
               "value": "node_modules/@crawlee/jsdom/node_modules/https-proxy-agent"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "agent-base",
+          "version": "7.1.3",
+          "bom-ref": "@crawlee/jsdom@3.18.3|agent-base@7.1.3",
+          "author": "Nathan Rajlich",
+          "description": "Turn a function into an `http.Agent` instance",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/agent-base@7.1.3#packages/agent-base",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/agent-base",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/agent-base/-/agent-base-7.1.3.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/@crawlee/jsdom/node_modules/agent-base"
             }
           ]
         },
@@ -61477,50 +61526,52 @@
           "name": "cdx:npm:package:path",
           "value": "node_modules/openid-client"
         }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "lru-cache",
-      "version": "6.0.0",
-      "bom-ref": "lru-cache@6.0.0",
-      "author": "Isaac Z. Schlueter",
-      "description": "A cache object that deletes the least-recently-used items.",
-      "licenses": [
-        {
-          "license": {
-            "id": "ISC",
-            "acknowledgement": "declared"
-          }
-        }
       ],
-      "purl": "pkg:npm/lru-cache@6.0.0",
-      "externalReferences": [
+      "components": [
         {
-          "url": "git://github.com/isaacs/node-lru-cache.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/isaacs/node-lru-cache#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/isaacs/node-lru-cache/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/lru-cache/-/lru-cache-6.0.0.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/lru-cache"
+          "type": "library",
+          "name": "lru-cache",
+          "version": "6.0.0",
+          "bom-ref": "openid-client@5.7.1|lru-cache@6.0.0",
+          "author": "Isaac Z. Schlueter",
+          "description": "A cache object that deletes the least-recently-used items.",
+          "licenses": [
+            {
+              "license": {
+                "id": "ISC",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/lru-cache@6.0.0",
+          "externalReferences": [
+            {
+              "url": "git://github.com/isaacs/node-lru-cache.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/isaacs/node-lru-cache#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/isaacs/node-lru-cache/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/lru-cache/-/lru-cache-6.0.0.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/openid-client/node_modules/lru-cache"
+            }
+          ]
         }
       ]
     },
@@ -63491,6 +63542,991 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/@prisma/get-platform"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "proxy-agent",
+      "version": "8.0.3",
+      "bom-ref": "proxy-agent@8.0.3",
+      "author": "Nathan Rajlich",
+      "description": "Maps proxy protocols to `http.Agent` implementations",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/proxy-agent@8.0.3#packages/proxy-agent",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/proxy-agent",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/proxy-agent/-/proxy-agent-8.0.3.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/proxy-agent"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "name": "http-proxy-agent",
+          "version": "9.1.0",
+          "bom-ref": "proxy-agent@8.0.3|http-proxy-agent@9.1.0",
+          "author": "Nathan Rajlich",
+          "description": "An HTTP(s) proxy `http.Agent` implementation for HTTP",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/http-proxy-agent@9.1.0#packages/http-proxy-agent",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/http-proxy-agent",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/http-proxy-agent/-/http-proxy-agent-9.1.0.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/proxy-agent/node_modules/http-proxy-agent"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "https-proxy-agent",
+          "version": "9.1.0",
+          "bom-ref": "proxy-agent@8.0.3|https-proxy-agent@9.1.0",
+          "author": "Nathan Rajlich",
+          "description": "An HTTP(s) proxy `http.Agent` implementation for HTTPS",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/https-proxy-agent@9.1.0#packages/https-proxy-agent",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/https-proxy-agent",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-9.1.0.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/proxy-agent/node_modules/https-proxy-agent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "agent-base",
+      "version": "9.0.0",
+      "bom-ref": "agent-base@9.0.0",
+      "author": "Nathan Rajlich",
+      "description": "Turn a function into an `http.Agent` instance",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/agent-base@9.0.0#packages/agent-base",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/agent-base",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/agent-base/-/agent-base-9.0.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/agent-base"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "proxy-agent-negotiate",
+      "version": "1.1.0",
+      "bom-ref": "proxy-agent-negotiate@1.1.0",
+      "author": "Nathan Rajlich",
+      "description": "Negotiate/SPNEGO proxy authentication for proxy-agents",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/proxy-agent-negotiate@1.1.0#packages/negotiate",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/negotiate",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/proxy-agent-negotiate/-/proxy-agent-negotiate-1.1.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/proxy-agent-negotiate"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lru-cache",
+      "version": "7.18.3",
+      "bom-ref": "lru-cache@7.18.3",
+      "author": "Isaac Z. Schlueter",
+      "description": "A cache object that deletes the least-recently-used items.",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/lru-cache@7.18.3",
+      "externalReferences": [
+        {
+          "url": "git://github.com/isaacs/node-lru-cache.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/isaacs/node-lru-cache#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/isaacs/node-lru-cache/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/lru-cache/-/lru-cache-7.18.3.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/lru-cache"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pac-proxy-agent",
+      "version": "9.1.1",
+      "bom-ref": "pac-proxy-agent@9.1.1",
+      "author": "Nathan Rajlich",
+      "description": "A PAC file proxy `http.Agent` implementation for HTTP",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/pac-proxy-agent@9.1.1#packages/pac-proxy-agent",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/pac-proxy-agent",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/pac-proxy-agent/-/pac-proxy-agent-9.1.1.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/pac-proxy-agent"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "name": "http-proxy-agent",
+          "version": "9.1.0",
+          "bom-ref": "pac-proxy-agent@9.1.1|http-proxy-agent@9.1.0",
+          "author": "Nathan Rajlich",
+          "description": "An HTTP(s) proxy `http.Agent` implementation for HTTP",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/http-proxy-agent@9.1.0#packages/http-proxy-agent",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/http-proxy-agent",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/http-proxy-agent/-/http-proxy-agent-9.1.0.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/pac-proxy-agent/node_modules/http-proxy-agent"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "https-proxy-agent",
+          "version": "9.1.0",
+          "bom-ref": "pac-proxy-agent@9.1.1|https-proxy-agent@9.1.0",
+          "author": "Nathan Rajlich",
+          "description": "An HTTP(s) proxy `http.Agent` implementation for HTTPS",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/https-proxy-agent@9.1.0#packages/https-proxy-agent",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/https-proxy-agent",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/TooTallNate/proxy-agents/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-9.1.0.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/pac-proxy-agent/node_modules/https-proxy-agent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "get-uri",
+      "version": "8.0.2",
+      "bom-ref": "get-uri@8.0.2",
+      "author": "Nathan Rajlich",
+      "description": "Returns a `stream.Readable` from a URI string",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/get-uri@8.0.2#packages/get-uri",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/get-uri",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/get-uri/-/get-uri-8.0.2.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/get-uri"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "basic-ftp",
+      "version": "6.2.6",
+      "bom-ref": "basic-ftp@6.2.6",
+      "author": "Patrick Juchli",
+      "description": "FTP client for Node.js, supports FTPS over TLS, IPv6, Async/Await, and Typescript.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/basic-ftp@6.2.6",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/patrickjuchli/basic-ftp.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/patrickjuchli/basic-ftp#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/patrickjuchli/basic-ftp/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/basic-ftp/-/basic-ftp-6.2.6.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/basic-ftp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "data-uri-to-buffer",
+      "version": "8.0.0",
+      "bom-ref": "data-uri-to-buffer@8.0.0",
+      "author": "Nathan Rajlich",
+      "description": "Create an ArrayBuffer instance from a Data URI string",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/data-uri-to-buffer@8.0.0#packages/data-uri-to-buffer",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/data-uri-to-buffer",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/data-uri-to-buffer/-/data-uri-to-buffer-8.0.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/data-uri-to-buffer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pac-resolver",
+      "version": "9.0.2",
+      "bom-ref": "pac-resolver@9.0.2",
+      "author": "Nathan Rajlich",
+      "description": "Generates an asynchronous resolver function from a PAC file",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/pac-resolver@9.0.2#packages/pac-resolver",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/pac-resolver",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/pac-resolver/-/pac-resolver-9.0.2.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/pac-resolver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "degenerator",
+      "version": "7.0.2",
+      "bom-ref": "degenerator@7.0.2",
+      "author": "Nathan Rajlich",
+      "description": "Compiles sync functions into async generator functions",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/degenerator@7.0.2#packages/degenerator",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/degenerator",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/degenerator/-/degenerator-7.0.2.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/degenerator"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ast-types",
+      "version": "0.13.4",
+      "bom-ref": "ast-types@0.13.4",
+      "author": "Ben Newman",
+      "description": "Esprima-compatible implementation of the Mozilla JS Parser API",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/ast-types@0.13.4",
+      "externalReferences": [
+        {
+          "url": "git://github.com/benjamn/ast-types.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "http://github.com/benjamn/ast-types",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/benjamn/ast-types/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/ast-types/-/ast-types-0.13.4.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/ast-types"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "name": "tslib",
+          "version": "2.9.1",
+          "bom-ref": "ast-types@0.13.4|tslib@2.9.1",
+          "author": "Microsoft Corp.",
+          "description": "Runtime library for TypeScript helper functions",
+          "licenses": [
+            {
+              "license": {
+                "id": "0BSD",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/tslib@2.9.1",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/Microsoft/tslib.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://www.typescriptlang.org/",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/Microsoft/TypeScript/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/tslib/-/tslib-2.9.1.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/ast-types/node_modules/tslib"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "quickjs-wasi",
+      "version": "3.10.0",
+      "bom-ref": "quickjs-wasi@3.10.0",
+      "description": "Snapshotable JavaScript runtime via WebAssembly. QuickJS-NG compiled to WASM with snapshot/restore support.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/quickjs-wasi@3.10.0?vcs_url=git%3A%2F%2Fgithub.com%2Fvercel-labs%2Fquickjs-wasi.git",
+      "externalReferences": [
+        {
+          "url": "git://github.com/vercel-labs/quickjs-wasi.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/vercel-labs/quickjs-wasi#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/vercel-labs/quickjs-wasi/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/quickjs-wasi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "netmask",
+      "version": "2.1.3",
+      "bom-ref": "netmask@2.1.3",
+      "author": "Olivier Poitrey",
+      "description": "Parse and lookup IP network blocks",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/netmask@2.1.3",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/rs/node-netmask.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/rs/node-netmask",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/rs/node-netmask/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/netmask/-/netmask-2.1.3.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/netmask"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "socks-proxy-agent",
+      "version": "10.1.0",
+      "bom-ref": "socks-proxy-agent@10.1.0",
+      "author": "Nathan Rajlich",
+      "description": "A SOCKS proxy `http.Agent` implementation for HTTP and HTTPS",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/socks-proxy-agent@10.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTooTallNate%2Fproxy-agents.git#packages/socks-proxy-agent",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TooTallNate/proxy-agents.git#packages/socks-proxy-agent",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TooTallNate/proxy-agents/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/socks-proxy-agent"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "proxy-from-env",
+      "version": "2.1.0",
+      "bom-ref": "proxy-from-env@2.1.0",
+      "author": "Rob Wu",
+      "description": "Offers getProxyForUrl to get the proxy URL for a URL, respecting the *_PROXY (e.g. HTTP_PROXY) and NO_PROXY environment variables.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/proxy-from-env@2.1.0",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/Rob--W/proxy-from-env.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/Rob--W/proxy-from-env#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/Rob--W/proxy-from-env/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-2.1.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/proxy-from-env"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ip-address",
+      "version": "10.7.7",
+      "bom-ref": "ip-address@10.7.7",
+      "author": "Beau Gunderson",
+      "description": "A library for parsing IPv4 and IPv6 IP addresses in node and the browser.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/ip-address@10.7.7",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/beaugunderson/ip-address.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/beaugunderson/ip-address#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/beaugunderson/ip-address/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/ip-address/-/ip-address-10.7.7.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/ip-address"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "smart-buffer",
+      "version": "4.2.0",
+      "bom-ref": "smart-buffer@4.2.0",
+      "author": "Josh Glazebrook",
+      "description": "smart-buffer is a Buffer wrapper that adds automatic read & write offset tracking, string operations, data insertions, and more.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/smart-buffer@4.2.0",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/JoshGlazebrook/smart-buffer.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/JoshGlazebrook/smart-buffer/",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/JoshGlazebrook/smart-buffer/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/smart-buffer/-/smart-buffer-4.2.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/smart-buffer"
         }
       ]
     },
@@ -71075,6 +72111,7 @@
         "pg@8.15.6",
         "postcss@8.5.35",
         "prisma@6.8.2",
+        "proxy-agent@8.0.3",
         "puppeteer@25.19.0",
         "react-cookie@7.2.2",
         "react-dom@19.1.0",
@@ -72443,19 +73480,22 @@
     {
       "ref": "@typespec/ts-http-runtime@0.2.2|https-proxy-agent@7.0.6",
       "dependsOn": [
-        "agent-base@7.1.3",
+        "@typespec/ts-http-runtime@0.2.2|agent-base@7.1.3",
         "debug@4.4.1"
       ]
+    },
+    {
+      "ref": "@typespec/ts-http-runtime@0.2.2|agent-base@7.1.3"
     },
     {
       "ref": "http-proxy-agent@7.0.2",
       "dependsOn": [
-        "agent-base@7.1.3",
+        "http-proxy-agent@7.0.2|agent-base@7.1.3",
         "debug@4.4.1"
       ]
     },
     {
-      "ref": "agent-base@7.1.3"
+      "ref": "http-proxy-agent@7.0.2|agent-base@7.1.3"
     },
     {
       "ref": "debug@4.4.1",
@@ -74978,18 +76018,21 @@
     {
       "ref": "proxy-chain@2.7.1",
       "dependsOn": [
-        "socks-proxy-agent@8.0.5",
+        "proxy-chain@2.7.1|socks-proxy-agent@8.0.5",
         "socks@2.8.11",
         "tslib@2.8.1"
       ]
     },
     {
-      "ref": "socks-proxy-agent@8.0.5",
+      "ref": "proxy-chain@2.7.1|socks-proxy-agent@8.0.5",
       "dependsOn": [
-        "agent-base@7.1.3",
+        "proxy-chain@2.7.1|agent-base@7.1.3",
         "debug@4.4.1",
         "socks@2.8.11"
       ]
+    },
+    {
+      "ref": "proxy-chain@2.7.1|agent-base@7.1.3"
     },
     {
       "ref": "socks@2.8.11",
@@ -74997,12 +76040,6 @@
         "ip-address@10.7.7",
         "smart-buffer@4.2.0"
       ]
-    },
-    {
-      "ref": "ip-address@10.7.7"
-    },
-    {
-      "ref": "smart-buffer@4.2.0"
     },
     {
       "ref": "tiny-typed-emitter@2.1.0"
@@ -75581,9 +76618,12 @@
     {
       "ref": "@crawlee/jsdom@3.18.3|https-proxy-agent@7.0.6",
       "dependsOn": [
-        "agent-base@7.1.3",
+        "@crawlee/jsdom@3.18.3|agent-base@7.1.3",
         "debug@4.4.1"
       ]
+    },
+    {
+      "ref": "@crawlee/jsdom@3.18.3|agent-base@7.1.3"
     },
     {
       "ref": "@crawlee/jsdom@3.18.3|tough-cookie@5.1.2",
@@ -80324,13 +81364,13 @@
       "ref": "openid-client@5.7.1",
       "dependsOn": [
         "jose@4.15.9",
-        "lru-cache@6.0.0",
+        "openid-client@5.7.1|lru-cache@6.0.0",
         "object-hash@2.2.0",
         "oidc-token-hash@5.1.0"
       ]
     },
     {
-      "ref": "lru-cache@6.0.0",
+      "ref": "openid-client@5.7.1|lru-cache@6.0.0",
       "dependsOn": [
         "yallist@4.0.0"
       ]
@@ -80549,9 +81589,140 @@
       ]
     },
     {
+      "ref": "proxy-agent@8.0.3",
+      "dependsOn": [
+        "agent-base@9.0.0",
+        "debug@4.4.1",
+        "proxy-agent@8.0.3|http-proxy-agent@9.1.0",
+        "proxy-agent@8.0.3|https-proxy-agent@9.1.0",
+        "lru-cache@7.18.3",
+        "pac-proxy-agent@9.1.1",
+        "proxy-from-env@2.1.0",
+        "socks-proxy-agent@10.1.0"
+      ]
+    },
+    {
+      "ref": "proxy-agent@8.0.3|http-proxy-agent@9.1.0",
+      "dependsOn": [
+        "agent-base@9.0.0",
+        "debug@4.4.1",
+        "proxy-agent-negotiate@1.1.0"
+      ]
+    },
+    {
+      "ref": "proxy-agent@8.0.3|https-proxy-agent@9.1.0",
+      "dependsOn": [
+        "agent-base@9.0.0",
+        "debug@4.4.1",
+        "proxy-agent-negotiate@1.1.0"
+      ]
+    },
+    {
+      "ref": "agent-base@9.0.0"
+    },
+    {
+      "ref": "proxy-agent-negotiate@1.1.0"
+    },
+    {
+      "ref": "lru-cache@7.18.3"
+    },
+    {
+      "ref": "pac-proxy-agent@9.1.1",
+      "dependsOn": [
+        "agent-base@9.0.0",
+        "debug@4.4.1",
+        "get-uri@8.0.2",
+        "pac-proxy-agent@9.1.1|http-proxy-agent@9.1.0",
+        "pac-proxy-agent@9.1.1|https-proxy-agent@9.1.0",
+        "pac-resolver@9.0.2",
+        "quickjs-wasi@3.10.0",
+        "socks-proxy-agent@10.1.0"
+      ]
+    },
+    {
+      "ref": "pac-proxy-agent@9.1.1|http-proxy-agent@9.1.0",
+      "dependsOn": [
+        "agent-base@9.0.0",
+        "debug@4.4.1",
+        "proxy-agent-negotiate@1.1.0"
+      ]
+    },
+    {
+      "ref": "pac-proxy-agent@9.1.1|https-proxy-agent@9.1.0",
+      "dependsOn": [
+        "agent-base@9.0.0",
+        "debug@4.4.1",
+        "proxy-agent-negotiate@1.1.0"
+      ]
+    },
+    {
+      "ref": "get-uri@8.0.2",
+      "dependsOn": [
+        "basic-ftp@6.2.6",
+        "data-uri-to-buffer@8.0.0",
+        "debug@4.4.1"
+      ]
+    },
+    {
+      "ref": "basic-ftp@6.2.6"
+    },
+    {
+      "ref": "data-uri-to-buffer@8.0.0"
+    },
+    {
+      "ref": "pac-resolver@9.0.2",
+      "dependsOn": [
+        "degenerator@7.0.2",
+        "netmask@2.1.3",
+        "quickjs-wasi@3.10.0"
+      ]
+    },
+    {
+      "ref": "degenerator@7.0.2",
+      "dependsOn": [
+        "ast-types@0.13.4",
+        "escodegen@2.1.0",
+        "esprima@4.0.1",
+        "quickjs-wasi@3.10.0"
+      ]
+    },
+    {
+      "ref": "ast-types@0.13.4",
+      "dependsOn": [
+        "ast-types@0.13.4|tslib@2.9.1"
+      ]
+    },
+    {
+      "ref": "ast-types@0.13.4|tslib@2.9.1"
+    },
+    {
+      "ref": "quickjs-wasi@3.10.0"
+    },
+    {
+      "ref": "netmask@2.1.3"
+    },
+    {
+      "ref": "socks-proxy-agent@10.1.0",
+      "dependsOn": [
+        "agent-base@9.0.0",
+        "debug@4.4.1",
+        "socks@2.8.11"
+      ]
+    },
+    {
+      "ref": "proxy-from-env@2.1.0"
+    },
+    {
+      "ref": "ip-address@10.7.7"
+    },
+    {
+      "ref": "smart-buffer@4.2.0"
+    },
+    {
       "ref": "@puppeteer/browsers@3.3.0",
       "dependsOn": [
         "modern-tar@0.8.7",
+        "proxy-agent@8.0.3",
         "@puppeteer/browsers@3.3.0|yargs@18.2.1"
       ]
     },
