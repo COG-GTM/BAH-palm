@@ -40,7 +40,7 @@ export const userGroupMembershipSchema = z.object({
 export type UserGroupMembership = z.infer<typeof userGroupMembershipSchema>;
 
 export const userGroupMemberFormSchema = z.object({
-  userId: z.string().uuid('A user must be selected'),
+  userId: z.string().guid('A user must be selected'),
   role: z.nativeEnum(UserGroupRole),
 });
 

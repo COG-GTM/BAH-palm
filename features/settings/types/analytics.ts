@@ -37,8 +37,8 @@ export type UsageRecords = {
 
 export const analyticsQuery = z.object({
   initiatedBy: z.nativeEnum(InitiatedBy),
-  aiProvider: z.string().uuid(' ').or(z.literal('all')), // Pass empty error message to not distort UI
-  model: z.string().uuid(' ').or(z.literal('all')), // Pass empty error message to not distort UI
+  aiProvider: z.string().guid(' ').or(z.literal('all')), // Pass empty error message to not distort UI
+  model: z.string().guid(' ').or(z.literal('all')), // Pass empty error message to not distort UI
   timeRange: z.nativeEnum(TimeRange),
 });
 
