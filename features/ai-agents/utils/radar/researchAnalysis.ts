@@ -66,6 +66,7 @@ export async function performResearchAnalysis({
     isArray: (name) => ['entry', 'author', 'category'].includes(name),
     parseTagValue: true,
     trimValues: true,
+    htmlEntities: true,
   });
 
   limiter.on('error', (error) => {
