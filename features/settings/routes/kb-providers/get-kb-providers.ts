@@ -10,7 +10,7 @@ import sanitizeKbProviderConfig from '@/features/settings/utils/sanitizeKbProvid
 const outputSchema = z.object({
   kbProviders: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       label: z.string(),
       kbProviderType: z.nativeEnum(KbProviderType),
       config: z.union([

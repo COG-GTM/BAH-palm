@@ -7,13 +7,13 @@ import getUserGroupMembership from '@/features/settings/dal/user-groups/getUserG
 import { UserGroupRole } from '@/features/shared/types/user-group';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
 });
 
 const outputSchema = z.object({
   userGroupProviders: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       label: z.string(),
       typeId: z.number().optional(),
       createdAt: z.date(),

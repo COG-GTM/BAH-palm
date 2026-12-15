@@ -95,8 +95,8 @@ export const uploadStatusColorCode: Record<DocumentUploadStatus, string> = {
 };
 
 export const DocumentSchema = z.object({
-  id: z.string().uuid(),
-  userId: z.string().uuid(),
+  id: z.string().guid(),
+  userId: z.string().guid(),
   filename: z.string(),
   createdAt: z.date(),
   uploadStatus: z.nativeEnum(DocumentUploadStatus),

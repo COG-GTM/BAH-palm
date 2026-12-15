@@ -6,12 +6,12 @@ import logger from '@/server/logger';
 import getChat from '@/features/chat/dal/getChat';
 
 const inputSchema = z.object({
-  chatId: z.string().uuid(),
+  chatId: z.string().guid(),
 });
 
 const outputSchema = z.object({
   chat: z.object({
-    id: z.string().uuid(),
+    id: z.string().guid(),
     modelId: z.string().nullable(),
     promptId: z.string().nullable(),
     summary: z.string().nullable(),

@@ -1,5 +1,6 @@
 import { act, fireEvent, render, renderHook, screen } from '@testing-library/react';
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 
 import RunPromptForm from './RunPromptForm';
 import { runPromptFormSchema, RunPromptForm as RunPromptFormType } from '@/features/shared/types';

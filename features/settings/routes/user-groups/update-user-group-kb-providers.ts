@@ -8,15 +8,15 @@ import { Forbidden } from '@/features/shared/errors/routeErrors';
 import updateUserGroupKbProviders from '@/features/settings/dal/user-groups/updateUserGroupKbProviders';
 
 const inputSchema = z.object({
-  userGroupId: z.string().uuid(),
-  kbProviderId: z.string().uuid(),
+  userGroupId: z.string().guid(),
+  kbProviderId: z.string().guid(),
   enabled: z.boolean(),
 });
 
 const outputSchema = z.object({
   userGroupKbProviders: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
     })
   ),
 });

@@ -1,6 +1,7 @@
 import { Dispatch, LegacyRef, SetStateAction, forwardRef, useState } from 'react';
 import { Button, Group, Select, Text } from '@mantine/core';
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 import {
   UserGroupMemberForm,
   userGroupMemberFormSchema,

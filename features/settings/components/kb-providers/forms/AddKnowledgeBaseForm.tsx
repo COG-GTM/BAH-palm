@@ -1,7 +1,8 @@
 import useCreateKnowledgeBase from '@/features/settings/api/kb-providers/create-knowledge-base';
 import { KnowledgeBaseForm, knowledgeBaseFormSchema } from '@/features/shared/types';
 import { ActionIcon, Group, TextInput } from '@mantine/core';
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 import { notifications } from '@mantine/notifications';
 import { IconCheck, IconX } from '@tabler/icons-react';
 import { DisplayKnowledgeBaseRow } from '@/features/settings/components/kb-providers/tables/KbProvidersTable';

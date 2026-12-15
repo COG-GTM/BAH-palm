@@ -4,14 +4,14 @@ import { procedure } from '@/server/trpc';
 import { Unauthorized } from '@/features/shared/errors/routeErrors';
 
 const inputSchema = z.object({
-  knowledgeBaseId: z.string().uuid(),
+  knowledgeBaseId: z.string().guid(),
   preselected: z.boolean(),
 });
 
 const outputSchema = z.object({
   knowledgeBases: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
     })
   ),
 });

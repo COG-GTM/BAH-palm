@@ -6,7 +6,7 @@ import deleteDocument from '@/features/shared/dal/document-upload/deleteDocument
 import getDocument from '@/features/shared/dal/document-upload/getDocument';
 
 const inputSchema = z.object({
-  documentId: z.string().uuid(),
+  documentId: z.string().guid(),
 });
 
 const outputSchema = z.object({

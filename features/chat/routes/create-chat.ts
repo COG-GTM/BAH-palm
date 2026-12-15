@@ -7,18 +7,18 @@ import getSystemConfig from '@/features/shared/dal/getSystemConfig';
 import createChat from '@/features/chat/dal/createChat';
 
 const inputSchema = z.object({
-  modelId: z.string().uuid(),
-  promptId: z.string().uuid().nullish(),
+  modelId: z.string().guid(),
+  promptId: z.string().guid().nullish(),
   summary: z.string().nullish(),
   systemMessage: z.string().nullish(),
 });
 
 const outputSchema = z.object({
   chat: z.object({
-    id: z.string().uuid(),
-    userId: z.string().uuid(),
-    modelId: z.string().uuid().nullable(),
-    promptId: z.string().uuid().nullable(),
+    id: z.string().guid(),
+    userId: z.string().guid(),
+    modelId: z.string().guid().nullable(),
+    promptId: z.string().guid().nullable(),
     summary: z.string().nullable(),
     createdAt: z.date(),
     updatedAt: z.date(),

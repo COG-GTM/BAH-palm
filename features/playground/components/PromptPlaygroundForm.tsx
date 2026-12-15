@@ -1,5 +1,6 @@
 import { Box, Button, Group, Select, Textarea, Space } from '@mantine/core';
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 import { useContext, useEffect, useState, useRef, JSX } from 'react';
 import { useRouter } from 'next/router';
 import { z } from 'zod';

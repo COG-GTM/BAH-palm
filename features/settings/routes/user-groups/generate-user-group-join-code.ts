@@ -11,7 +11,7 @@ import updateUserGroupJoinCode from '@/features/settings/dal/user-groups/updateU
 import getUserGroupMembership from '@/features/settings/dal/user-groups/getUserGroupMembership';
 
 const inputSchema = z.object({
-  userGroupId: z.string().uuid(),
+  userGroupId: z.string().guid(),
 });
 
 export default procedure

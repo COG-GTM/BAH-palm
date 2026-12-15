@@ -5,11 +5,11 @@ import { UserRole } from '@/features/shared/types/user';
 import { Forbidden } from '@/features/shared/errors/routeErrors';
 
 const input = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
 });
 
 const output = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   label: z.string(),
   description: z.string(),
 });

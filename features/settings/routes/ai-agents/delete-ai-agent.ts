@@ -7,11 +7,11 @@ import { UserRole } from '@/features/shared/types/user';
 import { Forbidden } from '@/features/shared/errors/routeErrors';
 
 const input = z.object({
-  agentId: z.string().uuid(),
+  agentId: z.string().guid(),
 });
 
 const output = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   label: z.string(),
   description: z.string().nullable(),
   type: z.nativeEnum(AiAgentType),

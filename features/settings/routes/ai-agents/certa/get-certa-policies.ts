@@ -6,14 +6,14 @@ import { UserRole } from '@/features/shared/types/user';
 import { Forbidden } from '@/features/shared/errors/routeErrors';
 
 const input = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
 });
 
 const output = z.object({
   policies: z.array(
     z.object({
-      id: z.string().uuid(),
-      aiAgentId: z.string().uuid(),
+      id: z.string().guid(),
+      aiAgentId: z.string().guid(),
       title: z.string(),
       content: z.string(),
       requirements: z.string(),

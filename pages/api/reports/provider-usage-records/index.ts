@@ -12,8 +12,8 @@ import logger from '@/server/logger';
 
 const inputSchema = z.object({
   initiatedBy: z.nativeEnum(InitiatedBy),
-  aiProvider: z.string().uuid().or(z.literal('all')),
-  model: z.string().uuid().or(z.literal('all')),
+  aiProvider: z.string().guid().or(z.literal('all')),
+  model: z.string().guid().or(z.literal('all')),
   timeRange: z.nativeEnum(TimeRange),
 });
 

@@ -15,10 +15,10 @@ import { Forbidden } from '@/features/shared/errors/routeErrors';
 import logger from '@/server/logger';
 
 const researchInput = z.object({
-  agentId: z.string().uuid(),
+  agentId: z.string().guid(),
   dateStart: z.string(),
   dateEnd: z.string(),
-  model: z.string().uuid(),
+  model: z.string().guid(),
   categories: z.array(z.string()),
   institutions: z.array(z.string()),
 });

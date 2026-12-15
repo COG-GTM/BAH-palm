@@ -6,12 +6,12 @@ import deleteCertaPolicy from '@/features/settings/dal/ai-agents/certa/deleteCer
 import { Forbidden } from '@/features/shared/errors/routeErrors';
 
 const inputSchema = z.object({
-  policyId: z.string().uuid(),
+  policyId: z.string().guid(),
 });
 
 const outputSchema = z.object({
-  id: z.string().uuid(),
-  aiAgentId: z.string().uuid(),
+  id: z.string().guid(),
+  aiAgentId: z.string().guid(),
 });
 
 export default procedure

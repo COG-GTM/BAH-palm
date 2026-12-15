@@ -8,7 +8,7 @@ import generateChatConversationSummary from '@/features/chat/system-ai/generateC
 import updateChatConversationSummary from '@/features/chat/dal/updateChatConversationSummary';
 
 const inputSchema = z.object({
-  chatId: z.string().uuid(),
+  chatId: z.string().guid(),
   messages: z.array(
     z.object({
       role: z.string(),

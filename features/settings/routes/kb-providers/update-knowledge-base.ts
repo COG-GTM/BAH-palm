@@ -6,16 +6,16 @@ import { Forbidden } from '@/features/shared/errors/routeErrors';
 import updateKnowledgeBase from '@/features/settings/dal/kb-providers/updateKnowledgeBase';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   label: z.string(),
   externalId: z.string(),
 });
 
 const outputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   label: z.string(),
   externalId: z.string(),
-  kbProviderId: z.string().uuid(),
+  kbProviderId: z.string().guid(),
 });
 
 export default procedure

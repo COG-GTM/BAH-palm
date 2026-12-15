@@ -7,8 +7,8 @@ import getUsageRecords from '@/features/settings/dal/analytics/getUsageRecords';
 
 const inputSchema = z.object({
   initiatedBy: z.nativeEnum(InitiatedBy),
-  aiProvider: z.string().uuid().or(z.literal('all')),
-  model: z.string().uuid().or(z.literal('all')),
+  aiProvider: z.string().guid().or(z.literal('all')),
+  model: z.string().guid().or(z.literal('all')),
   timeRange: z.nativeEnum(TimeRange),
 });
 
@@ -19,11 +19,11 @@ const outputSchema = z.object({
   timeRange: z.nativeEnum(TimeRange),
   totalCost: z.number(),
   providers: z.array(z.object({
-    id: z.string().uuid(),
+    id: z.string().guid(),
     label: z.string(),
     cost: z.number(),
     models: z.array(z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       label: z.string(),
       cost: z.number(),
     })),

@@ -7,15 +7,15 @@ import getUserGroupMembership from '@/features/settings/dal/user-groups/getUserG
 import updateUserGroupAiAgents from '@/features/settings/dal/user-groups/updateUserGroupAiAgents';
 
 const inputSchema = z.object({
-  userGroupId: z.string().uuid(),
-  aiAgentId: z.string().uuid(),
+  userGroupId: z.string().guid(),
+  aiAgentId: z.string().guid(),
   enabled: z.boolean(),
 });
 
 const outputSchema = z.object({
   userGroupAiAgents: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       name: z.string(),
       description: z.string(),
     })

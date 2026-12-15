@@ -6,7 +6,7 @@ import { Unauthorized } from '@/features/shared/errors/routeErrors';
 const outputSchema = z.object({
   userPreselectedKnowledgeBases: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
     })
   ),
 });

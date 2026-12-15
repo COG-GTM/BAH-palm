@@ -6,12 +6,12 @@ import logger from '@/server/logger';
 import getOriginPrompt from '@/features/chat/dal/getOriginPrompt';
 
 const inputSchema = z.object({
-  promptId: z.string().uuid(),
+  promptId: z.string().guid(),
 });
 
 const outputSchema = z.object({
   prompt: z.object({
-    id: z.string().uuid(),
+    id: z.string().guid(),
     title: z.string(),
     description: z.string(),
     instructions: z.string(),

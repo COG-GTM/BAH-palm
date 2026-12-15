@@ -7,11 +7,11 @@ import getUser from '@/features/settings/dal/shared/getUser';
 import getUserGroup from '@/features/settings/dal/user-groups/getUserGroup';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
 });
 
 const outputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
 });
 
 export default procedure

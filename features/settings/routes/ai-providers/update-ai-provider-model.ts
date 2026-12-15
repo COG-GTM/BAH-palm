@@ -6,7 +6,7 @@ import { Forbidden } from '@/features/shared/errors/routeErrors';
 import { TOKEN_COST_RATE } from '@/features/shared/utils';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   name: z.string(),
   externalId: z.string(),
   costPerMillionInputTokens: z.number(),
@@ -14,12 +14,12 @@ const inputSchema = z.object({
 });
 
 const outputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   name: z.string(),
   externalId: z.string(),
   costPerMillionInputTokens: z.number(),
   costPerMillionOutputTokens: z.number(),
-  aiProviderId: z.string().uuid(),
+  aiProviderId: z.string().guid(),
   providerLabel: z.string(),
 });
 

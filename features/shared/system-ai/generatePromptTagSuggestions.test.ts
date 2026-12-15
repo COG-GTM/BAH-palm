@@ -1,6 +1,6 @@
 import { AIFactory } from '@/features/ai-provider';
 import { AiSettings } from '@/types';
-import { Prompt, promptTagSchema } from '@/features/shared/types';
+import { Prompt, PROMPT_TAG_MAX_LENGTH } from '@/features/shared/types';
 import logger from '@/server/logger';
 import getMostCommonPromptTags from '@/features/shared/dal/getMostCommonPromptTags';
 import generatePromptTagSuggestions from '@/features/shared/system-ai/generatePromptTagSuggestions';
@@ -45,9 +45,7 @@ describe('generatePromptTagSuggestions', () => {
   };
   const mockMostCommonPromptTags = ['coding', 'document-analysis', 'content-generation'];
 
-  const promptTagMaxLength = promptTagSchema._def.schema._def.schema._def.checks.find(
-    (check): check is { kind: 'max'; value: number } => check.kind === 'max'
-  )?.value;
+  const promptTagMaxLength = PROMPT_TAG_MAX_LENGTH;
 
   const generatePromptTagsInstructions = `
 **Persona:**

@@ -9,12 +9,12 @@ import getMessage from '@/features/chat/dal/getMessage';
 import deleteMessagesSince from '@/features/chat/dal/deleteMessagesSince';
 
 const inputSchema = z.object({
-  chatId: z.string().uuid(),
-  messageId: z.string().uuid(),
+  chatId: z.string().guid(),
+  messageId: z.string().guid(),
 });
 
 const outputSchema = z.object({
-  messageId: z.string().uuid(),
+  messageId: z.string().guid(),
   messagedAt: z.date(),
 });
 

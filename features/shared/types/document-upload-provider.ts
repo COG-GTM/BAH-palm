@@ -58,7 +58,7 @@ const providerConfigSchema = z.discriminatedUnion('providerType', [
     region: z.string(),
     s3Uri: z.string().min(1, 'An S3 URI is required'),
   }),
-], { errorMap: () => ({ message: 'Select a valid provider' }) });
+], { error: 'Select a valid provider' });
 
 export const addDocumentUploadProviderSchema = z
   .object({

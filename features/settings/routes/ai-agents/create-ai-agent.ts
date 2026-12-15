@@ -12,7 +12,7 @@ const inputSchema = z.object({
 });
 
 const outputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   label: z.string(),
   description: z.string(),
   type: z.nativeEnum(AiAgentType),

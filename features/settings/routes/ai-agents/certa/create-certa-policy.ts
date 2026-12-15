@@ -6,15 +6,15 @@ import { procedure } from '@/server/trpc';
 import createCertaPolicy from '@/features/settings/dal/ai-agents/certa/createCertaPolicy';
 
 const input = z.object({
-  aiAgentId: z.string().uuid(),
+  aiAgentId: z.string().guid(),
   title: z.string(),
   content: z.string(),
   requirements: z.string(),
 });
 
 const output = z.object({
-  id: z.string().uuid(),
-  aiAgentId: z.string().uuid(),
+  id: z.string().guid(),
+  aiAgentId: z.string().guid(),
   title: z.string(),
   content: z.string(),
   requirements: z.string(),

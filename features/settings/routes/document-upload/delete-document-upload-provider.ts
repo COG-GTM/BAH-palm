@@ -6,11 +6,11 @@ import { UserRole } from '@/features/shared/types/user';
 import { Forbidden } from '@/features/shared/errors/routeErrors';
 
 const inputSchema = z.object({
-  providerId: z.string().uuid(),
+  providerId: z.string().guid(),
 });
 
 const outputSchema = z.object({
-  providerId: z.string().uuid(),
+  providerId: z.string().guid(),
 });
 
 export default procedure

@@ -7,13 +7,13 @@ import getUsers from '@/features/settings/dal/shared/getUsers';
 
 const inputSchema = z.object({
   searchQuery: z.string(),
-  userId: z.string().uuid().optional(),
+  userId: z.string().guid().optional(),
 });
 
 const outputSchema = z.object({
   users: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       name: z.string(),
       email: z.string().email().nullable(),
       role: z.nativeEnum(UserRole),

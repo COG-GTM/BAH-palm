@@ -7,9 +7,9 @@ import getChat from '@/features/chat/dal/getChat';
 import db from '@/server/db';
 
 const inputSchema = z.object({
-  chatId: z.string().uuid(),
+  chatId: z.string().guid(),
   jobId: z.string(),
-  messageId: z.string().uuid(),
+  messageId: z.string().guid(),
 });
 
 const outputSchema = z.object({
