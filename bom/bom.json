@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "version": 1,
-  "serialNumber": "urn:uuid:04f69310-d010-4e56-a5d9-c8fcecc7e63b",
+  "serialNumber": "urn:uuid:61ca7f90-faf9-454c-b2a1-0e89363d12bb",
   "metadata": {
-    "timestamp": "2026-12-15T20:02:46.282Z",
+    "timestamp": "2026-12-15T20:10:52.606Z",
     "tools": {
       "components": [
         {
@@ -66655,6 +66655,46 @@
     },
     {
       "type": "library",
+      "name": "yauzl",
+      "version": "3.4.0",
+      "bom-ref": "yauzl@3.4.0",
+      "author": "Josh Wolfe",
+      "description": "yet another unzip library for node",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/yauzl@3.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthejoshwolfe%2Fyauzl.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/thejoshwolfe/yauzl.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/thejoshwolfe/yauzl",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/thejoshwolfe/yauzl/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/yauzl"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "chromium-bidi",
       "version": "157.0.8090-0",
       "bom-ref": "chromium-bidi@157.0.8090-0",
@@ -73532,6 +73572,51 @@
           "value": "node_modules/winston-transport"
         }
       ]
+    },
+    {
+      "type": "library",
+      "name": "pend",
+      "version": "1.2.0",
+      "bom-ref": "pend@1.2.0",
+      "author": "Andrew Kelley",
+      "description": "dead-simple optimistic async helper",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/pend@1.2.0",
+      "externalReferences": [
+        {
+          "url": "git://github.com/andrewrk/node-pend.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/andrewrk/node-pend#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/andrewrk/node-pend/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/pend/-/pend-1.2.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/pend"
+        }
+      ]
     }
   ],
   "dependencies": [
@@ -73622,6 +73707,7 @@
         "typescript@5.8.3",
         "uuid@11.1.1",
         "winston@3.17.0",
+        "yauzl@3.4.0",
         "zod@4.6.7"
       ]
     },
@@ -83456,7 +83542,8 @@
       "dependsOn": [
         "modern-tar@0.8.7",
         "proxy-agent@8.0.3",
-        "@puppeteer/browsers@3.3.0|yargs@18.2.1"
+        "@puppeteer/browsers@3.3.0|yargs@18.2.1",
+        "yauzl@3.4.0"
       ]
     },
     {
@@ -83532,6 +83619,12 @@
     },
     {
       "ref": "get-east-asian-width@1.7.0"
+    },
+    {
+      "ref": "yauzl@3.4.0",
+      "dependsOn": [
+        "pend@1.2.0"
+      ]
     },
     {
       "ref": "chromium-bidi@157.0.8090-0",
@@ -84553,6 +84646,9 @@
         "readable-stream@3.6.2",
         "triple-beam@1.4.1"
       ]
+    },
+    {
+      "ref": "pend@1.2.0"
     }
   ]
 }
