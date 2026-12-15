@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "version": 1,
-  "serialNumber": "urn:uuid:00312cc4-d89f-4225-a0d5-103adc007c6d",
+  "serialNumber": "urn:uuid:04f69310-d010-4e56-a5d9-c8fcecc7e63b",
   "metadata": {
-    "timestamp": "2026-12-15T19:54:31.499Z",
+    "timestamp": "2026-12-15T20:02:46.282Z",
     "tools": {
       "components": [
         {
@@ -9550,138 +9550,140 @@
           "name": "cdx:npm:package:path",
           "value": "node_modules/@floating-ui/react-dom"
         }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "dom",
-      "group": "@floating-ui",
-      "version": "1.7.0",
-      "bom-ref": "@floating-ui/dom@1.7.0",
-      "author": "atomiks",
-      "description": "Floating UI for the web",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
       ],
-      "purl": "pkg:npm/%40floating-ui/dom@1.7.0#packages/dom",
-      "externalReferences": [
+      "components": [
         {
-          "url": "git+https://github.com/floating-ui/floating-ui.git#packages/dom",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+          "type": "library",
+          "name": "dom",
+          "group": "@floating-ui",
+          "version": "1.7.0",
+          "bom-ref": "@floating-ui/react-dom@1.3.0|@floating-ui/dom@1.7.0",
+          "author": "atomiks",
+          "description": "Floating UI for the web",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/%40floating-ui/dom@1.7.0#packages/dom",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/floating-ui/floating-ui.git#packages/dom",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://floating-ui.com",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/floating-ui/floating-ui",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/@floating-ui/dom/-/dom-1.7.0.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/@floating-ui/react-dom/node_modules/@floating-ui/dom"
+            }
+          ]
         },
         {
-          "url": "https://floating-ui.com",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
+          "type": "library",
+          "name": "core",
+          "group": "@floating-ui",
+          "version": "1.7.0",
+          "bom-ref": "@floating-ui/react-dom@1.3.0|@floating-ui/core@1.7.0",
+          "author": "atomiks",
+          "description": "Positioning library for floating elements: tooltips, popovers, dropdowns, and more",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/%40floating-ui/core@1.7.0#packages/core",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/floating-ui/floating-ui.git#packages/core",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://floating-ui.com",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/floating-ui/floating-ui",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/@floating-ui/core/-/core-1.7.0.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/@floating-ui/react-dom/node_modules/@floating-ui/core"
+            }
+          ]
         },
         {
-          "url": "https://github.com/floating-ui/floating-ui",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/@floating-ui/dom/-/dom-1.7.0.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/@floating-ui/dom"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "core",
-      "group": "@floating-ui",
-      "version": "1.7.0",
-      "bom-ref": "@floating-ui/core@1.7.0",
-      "author": "atomiks",
-      "description": "Positioning library for floating elements: tooltips, popovers, dropdowns, and more",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40floating-ui/core@1.7.0#packages/core",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/floating-ui/floating-ui.git#packages/core",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://floating-ui.com",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/floating-ui/floating-ui",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/@floating-ui/core/-/core-1.7.0.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/@floating-ui/core"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "utils",
-      "group": "@floating-ui",
-      "version": "0.2.9",
-      "bom-ref": "@floating-ui/utils@0.2.9",
-      "author": "atomiks",
-      "description": "Utilities for Floating UI",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40floating-ui/utils@0.2.9?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/floating-ui/floating-ui.git#packages/utils",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://floating-ui.com",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/floating-ui/floating-ui",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/@floating-ui/utils"
+          "type": "library",
+          "name": "utils",
+          "group": "@floating-ui",
+          "version": "0.2.9",
+          "bom-ref": "@floating-ui/react-dom@1.3.0|@floating-ui/utils@0.2.9",
+          "author": "atomiks",
+          "description": "Utilities for Floating UI",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/%40floating-ui/utils@0.2.9?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/floating-ui/floating-ui.git#packages/utils",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://floating-ui.com",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/floating-ui/floating-ui",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/@floating-ui/react-dom/node_modules/@floating-ui/utils"
+            }
+          ]
         }
       ]
     },
@@ -12637,8 +12639,8 @@
       "type": "library",
       "name": "react-query-devtools",
       "group": "@tanstack",
-      "version": "5.75.5",
-      "bom-ref": "@tanstack/react-query-devtools@5.75.5",
+      "version": "5.108.7",
+      "bom-ref": "@tanstack/react-query-devtools@5.108.7",
       "author": "tannerlinsley",
       "description": "Developer tools to interact with and visualize the TanStack/react-query cache",
       "licenses": [
@@ -12649,7 +12651,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40tanstack/react-query-devtools@5.75.5#packages/react-query-devtools",
+      "purl": "pkg:npm/%40tanstack/react-query-devtools@5.108.7#packages/react-query-devtools",
       "externalReferences": [
         {
           "url": "git+https://github.com/TanStack/query.git#packages/react-query-devtools",
@@ -12667,7 +12669,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@tanstack/react-query-devtools/-/react-query-devtools-5.75.5.tgz",
+          "url": "https://registry.npmjs.org/@tanstack/react-query-devtools/-/react-query-devtools-5.108.7.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -12683,8 +12685,8 @@
       "type": "library",
       "name": "query-devtools",
       "group": "@tanstack",
-      "version": "5.74.7",
-      "bom-ref": "@tanstack/query-devtools@5.74.7",
+      "version": "5.108.7",
+      "bom-ref": "@tanstack/query-devtools@5.108.7",
       "author": "tannerlinsley",
       "description": "Developer tools to interact with and visualize the TanStack Query cache",
       "licenses": [
@@ -12695,7 +12697,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40tanstack/query-devtools@5.74.7#packages/query-devtools",
+      "purl": "pkg:npm/%40tanstack/query-devtools@5.108.7#packages/query-devtools",
       "externalReferences": [
         {
           "url": "git+https://github.com/TanStack/query.git#packages/query-devtools",
@@ -12713,7 +12715,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@tanstack/query-devtools/-/query-devtools-5.74.7.tgz",
+          "url": "https://registry.npmjs.org/@tanstack/query-devtools/-/query-devtools-5.108.7.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -12727,10 +12729,1551 @@
     },
     {
       "type": "library",
+      "name": "core",
+      "group": "@kobalte",
+      "version": "0.13.15",
+      "bom-ref": "@kobalte/core@0.13.15",
+      "author": "jer3m01",
+      "description": "Unstyled components and primitives for building accessible web apps and design systems with SolidJS.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40kobalte/core@0.13.15",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/kobaltedev/kobalte.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/kobaltedev/kobalte/tree/main/packages/core#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/kobaltedev/kobalte/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@kobalte/core/-/core-0.13.15.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@kobalte/core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "dom",
+      "group": "@floating-ui",
+      "version": "1.8.0",
+      "bom-ref": "@floating-ui/dom@1.8.0",
+      "author": "atomiks",
+      "description": "Floating UI for the web",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40floating-ui/dom@1.8.0#packages/dom",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/floating-ui/floating-ui.git#packages/dom",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://floating-ui.com",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/floating-ui/floating-ui",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@floating-ui/dom/-/dom-1.8.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@floating-ui/dom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "core",
+      "group": "@floating-ui",
+      "version": "1.8.0",
+      "bom-ref": "@floating-ui/core@1.8.0",
+      "author": "atomiks",
+      "description": "Positioning library for floating elements: tooltips, popovers, dropdowns, and more",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40floating-ui/core@1.8.0#packages/core",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/floating-ui/floating-ui.git#packages/core",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://floating-ui.com",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/floating-ui/floating-ui",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@floating-ui/core/-/core-1.8.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@floating-ui/core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "utils",
+      "group": "@floating-ui",
+      "version": "0.2.12",
+      "bom-ref": "@floating-ui/utils@0.2.12",
+      "author": "atomiks",
+      "description": "Utilities for Floating UI",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40floating-ui/utils@0.2.12?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/floating-ui/floating-ui.git#packages/utils",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://floating-ui.com",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/floating-ui/floating-ui",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@floating-ui/utils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "number",
+      "group": "@internationalized",
+      "version": "3.6.10",
+      "bom-ref": "@internationalized/number@3.6.10",
+      "description": "Internationalized number formatting and parsing utilities",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40internationalized/number@3.6.10",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/adobe/react-spectrum.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/adobe/react-spectrum#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/adobe/react-spectrum/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@internationalized/number/-/number-3.6.10.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@internationalized/number"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "name": "helpers",
+          "group": "@swc",
+          "version": "0.5.24",
+          "bom-ref": "@internationalized/number@3.6.10|@swc/helpers@0.5.24",
+          "author": "강동윤",
+          "description": "External helpers for the swc project.",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/%40swc/helpers@0.5.24#packages/helpers",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/swc-project/swc.git#packages/helpers",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+            },
+            {
+              "url": "https://swc.rs",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/swc-project/swc/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.24.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/@internationalized/number/node_modules/@swc/helpers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "utils",
+      "group": "@kobalte",
+      "version": "0.9.3",
+      "bom-ref": "@kobalte/utils@0.9.3",
+      "author": "Fabien Marie-Louise",
+      "description": "Common utilities and types for Kobalte.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40kobalte/utils@0.9.3",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/kobaltedev/kobalte.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/kobaltedev/kobalte/tree/main/packages/utils#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/kobaltedev/kobalte/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@kobalte/utils/-/utils-0.9.3.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@kobalte/utils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "event-listener",
+      "group": "@solid-primitives",
+      "version": "2.4.8",
+      "bom-ref": "@solid-primitives/event-listener@2.4.8",
+      "author": "David Di Biase",
+      "description": "SolidJS Primitives to manage creating event listeners.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/event-listener@2.4.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fsolidjs-community%2Fsolid-primitives.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://primitives.solidjs.community/package/event-listener",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/event-listener"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "keyed",
+      "group": "@solid-primitives",
+      "version": "1.5.3",
+      "bom-ref": "@solid-primitives/keyed@1.5.3",
+      "author": "Damian Tarnawski @thetarnav",
+      "description": "Control Flow primitives and components that require specifying explicit keys to identify or rerender elements.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/keyed@1.5.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fsolidjs-community%2Fsolid-primitives.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://primitives.solidjs.community/package/keyed",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/keyed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "map",
+      "group": "@solid-primitives",
+      "version": "0.4.13",
+      "bom-ref": "@solid-primitives/map@0.4.13",
+      "author": "Damian Tarnawski @thetarnav",
+      "description": "The Map & WeakMap data structures as a reactive signals.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/map@0.4.13",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://primitives.solidjs.community/package/map",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@solid-primitives/map/-/map-0.4.13.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/map"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "trigger",
+      "group": "@solid-primitives",
+      "version": "1.2.6",
+      "bom-ref": "@solid-primitives/trigger@1.2.6",
+      "author": "Damian Tarnawski",
+      "description": "A set of primitives based on Solid signals, used to trigger computations.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/trigger@1.2.6",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://primitives.solidjs.community/package/trigger",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@solid-primitives/trigger/-/trigger-1.2.6.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/trigger"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "utils",
+      "group": "@solid-primitives",
+      "version": "6.4.3",
+      "bom-ref": "@solid-primitives/utils@6.4.3",
+      "author": "Damian Tarnawski @thetarnav",
+      "description": "A bunch of reactive utility types and functions, for building primitives with Solid.js",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/utils@6.4.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fsolidjs-community%2Fsolid-primitives.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/tree/v1/packages/utils#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/utils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "solid-js",
+      "version": "1.9.21",
+      "bom-ref": "solid-js@1.9.21",
+      "author": "Ryan Carniato",
+      "description": "A declarative JavaScript library for building user interfaces.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/solid-js@1.9.21?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fsolidjs%2Fsolid.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs/solid.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://solidjs.com",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs/solid/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/solid-js"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "name": "csstype",
+          "version": "3.2.4",
+          "bom-ref": "solid-js@1.9.21|csstype@3.2.4",
+          "author": "Fredrik Nicol",
+          "description": "Strict TypeScript and Flow types for style based on MDN data",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/csstype@3.2.4",
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/frenic/csstype.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/frenic/csstype#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/frenic/csstype/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "https://registry.npmjs.org/csstype/-/csstype-3.2.4.tgz",
+              "type": "distribution",
+              "comment": "as detected from npm-ls property \"resolved\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/solid-js/node_modules/csstype"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "media",
+      "group": "@solid-primitives",
+      "version": "2.3.8",
+      "bom-ref": "@solid-primitives/media@2.3.8",
+      "author": "David Di Biase",
+      "description": "Primitives for media query and device features",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/media@2.3.8",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://primitives.solidjs.community/package/media",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@solid-primitives/media/-/media-2.3.8.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/media"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rootless",
+      "group": "@solid-primitives",
+      "version": "1.5.6",
+      "bom-ref": "@solid-primitives/rootless@1.5.6",
+      "author": "Damian Tarnawski @thetarnav",
+      "description": "A collection of helpers that aim to simplify using reactive primitives outside of reactive roots, and managing disposal of reactive roots.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/rootless@1.5.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fsolidjs-community%2Fsolid-primitives.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://primitives.solidjs.community/package/rootless",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/rootless"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "static-store",
+      "group": "@solid-primitives",
+      "version": "0.1.6",
+      "bom-ref": "@solid-primitives/static-store@0.1.6",
+      "author": "Damian Tarnawski",
+      "description": "Primitives for creating small reactive objects that doesn't change their shape over time - don't need a proxy wrapper.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/static-store@0.1.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fsolidjs-community%2Fsolid-primitives.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://primitives.solidjs.community/package/static-store",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/static-store"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "props",
+      "group": "@solid-primitives",
+      "version": "3.2.6",
+      "bom-ref": "@solid-primitives/props@3.2.6",
+      "author": "Damian Tarnawski",
+      "description": "Library of primitives focused around component props.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/props@3.2.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fsolidjs-community%2Fsolid-primitives.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://primitives.solidjs.community/package/props",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/props"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "refs",
+      "group": "@solid-primitives",
+      "version": "1.1.6",
+      "bom-ref": "@solid-primitives/refs@1.1.6",
+      "author": "Damian Tarnawski @thetarnav",
+      "description": "Library of primitives, components and directives for SolidJS that help managing references to JSX elements.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/refs@1.1.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fsolidjs-community%2Fsolid-primitives.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://primitives.solidjs.community/package/refs",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/refs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "resize-observer",
+      "group": "@solid-primitives",
+      "version": "2.2.2",
+      "bom-ref": "@solid-primitives/resize-observer@2.2.2",
+      "author": "Moshe Udimar",
+      "description": "Reactive primitives for observing resizing of HTML elements.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/resize-observer@2.2.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fsolidjs-community%2Fsolid-primitives.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://primitives.solidjs.community/package/resize-observer",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/resize-observer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "solid-presence",
+      "version": "0.2.0",
+      "bom-ref": "solid-presence@0.2.0",
+      "author": "Jasmin Noetzli",
+      "description": "SolidJS utility that manages the presence of an element in the DOM while being aware of pending animations.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/solid-presence@0.2.0",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/corvudev/corvu.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://corvu.dev/docs/utilities/presence",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/corvudev/corvu/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/solid-presence/-/solid-presence-0.2.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/solid-presence"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "utils",
+      "group": "@corvu",
+      "version": "0.4.2",
+      "bom-ref": "@corvu/utils@0.4.2",
+      "author": "Jasmin Noetzli",
+      "description": "Utilities for corvu",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40corvu/utils@0.4.2",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/corvudev/corvu.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://corvu.dev",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/corvudev/corvu/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@corvu/utils/-/utils-0.4.2.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@corvu/utils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "solid-prevent-scroll",
+      "version": "0.1.11",
+      "bom-ref": "solid-prevent-scroll@0.1.11",
+      "author": "Jasmin Noetzli",
+      "description": "SolidJS utility that prevents scrolling outside of a given DOM element. Works by preventing events that else would lead to scrolling.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/solid-prevent-scroll@0.1.11",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/corvudev/corvu.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://corvu.dev/docs/utilities/prevent-scroll",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/corvudev/corvu/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/solid-prevent-scroll/-/solid-prevent-scroll-0.1.11.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/solid-prevent-scroll"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "storage",
+      "group": "@solid-primitives",
+      "version": "1.3.11",
+      "bom-ref": "@solid-primitives/storage@1.3.11",
+      "author": "Alex Lohr",
+      "description": "Primitive that provides reactive wrappers for storage access",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/storage@1.3.11",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/tree/main/packages/storage",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@solid-primitives/storage/-/storage-1.3.11.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/storage"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "match-sorter-utils",
+      "group": "@tanstack",
+      "version": "9.2.6",
+      "bom-ref": "@tanstack/match-sorter-utils@9.2.6",
+      "description": "A fork of match-sorter with separated filtering and sorting phases",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40tanstack/match-sorter-utils@9.2.6#packages/match-sorter-utils",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TanStack/table.git#packages/match-sorter-utils",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://tanstack.com/table",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TanStack/table/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@tanstack/match-sorter-utils/-/match-sorter-utils-9.2.6.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@tanstack/match-sorter-utils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "remove-accents",
+      "version": "0.5.0",
+      "bom-ref": "remove-accents@0.5.0",
+      "author": "Marin Atanasov",
+      "description": "Converting the accented characters to their corresponding non-accented ASCII characters.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/remove-accents@0.5.0",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/tyxla/remove-accents.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/tyxla/remove-accents",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/tyxla/remove-accents/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/remove-accents/-/remove-accents-0.5.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/remove-accents"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "query-core",
+      "group": "@tanstack",
+      "version": "5.108.7",
+      "bom-ref": "@tanstack/query-core@5.108.7",
+      "author": "tannerlinsley",
+      "description": "The framework agnostic core that powers TanStack Query",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40tanstack/query-core@5.108.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTanStack%2Fquery.git#packages/query-core",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TanStack/query.git#packages/query-core",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://tanstack.com/query",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TanStack/query/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@tanstack/query-core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "solid-virtual",
+      "group": "@tanstack",
+      "version": "3.14.0",
+      "bom-ref": "@tanstack/solid-virtual@3.14.0",
+      "author": "Tanner Linsley",
+      "description": "Headless UI for virtualizing scrollable elements in Solid",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40tanstack/solid-virtual@3.14.0#packages/solid-virtual",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TanStack/virtual.git#packages/solid-virtual",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://tanstack.com/virtual",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TanStack/virtual/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@tanstack/solid-virtual/-/solid-virtual-3.14.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@tanstack/solid-virtual"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "virtual-core",
+      "group": "@tanstack",
+      "version": "3.21.0",
+      "bom-ref": "@tanstack/virtual-core@3.21.0",
+      "author": "Tanner Linsley",
+      "description": "Headless UI for virtualizing scrollable elements in TS/JS + Frameworks",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40tanstack/virtual-core@3.21.0#packages/virtual-core",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/TanStack/virtual.git#packages/virtual-core",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://tanstack.com/virtual",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/TanStack/virtual/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@tanstack/virtual-core/-/virtual-core-3.21.0.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@tanstack/virtual-core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "seroval-plugins",
+      "version": "1.6.12",
+      "bom-ref": "seroval-plugins@1.6.12",
+      "author": "Alexis Munsayac",
+      "description": "Stringify JS values",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/seroval-plugins@1.6.12",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/lxsmnsyc/seroval.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/lxsmnsyc/seroval/tree/main/packages/plugins",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/lxsmnsyc/seroval/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/seroval-plugins/-/seroval-plugins-1.6.12.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/seroval-plugins"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "seroval",
+      "version": "1.6.12",
+      "bom-ref": "seroval@1.6.12",
+      "author": "Alexis Munsayac",
+      "description": "Stringify JS values",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/seroval@1.6.12?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flxsmnsyc%2Fseroval.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/lxsmnsyc/seroval.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/lxsmnsyc/seroval/tree/main/packages/seroval",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/lxsmnsyc/seroval/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/seroval"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "solid-transition-group",
+      "version": "0.2.3",
+      "bom-ref": "solid-transition-group@0.2.3",
+      "author": "Ryan Carniato",
+      "description": "Components to manage animations for SolidJS",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/solid-transition-group@0.2.3",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs/solid-transition-group.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/solidjs/solid-transition-group#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs/solid-transition-group/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/solid-transition-group/-/solid-transition-group-0.2.3.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/solid-transition-group"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "transition-group",
+      "group": "@solid-primitives",
+      "version": "1.1.2",
+      "bom-ref": "@solid-primitives/transition-group@1.1.2",
+      "author": "Damian Tarnawski",
+      "description": "Reactive primitives for implementing transition effects in SolidJS",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40solid-primitives/transition-group@1.1.2",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/solidjs-community/solid-primitives.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://primitives.solidjs.community/package/transition-group",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/solidjs-community/solid-primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@solid-primitives/transition-group/-/transition-group-1.1.2.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@solid-primitives/transition-group"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "superjson",
+      "version": "2.2.7",
+      "bom-ref": "superjson@2.2.7",
+      "author": "Simon Knott",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/superjson@2.2.7",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/blitz-js/superjson.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/blitz-js/superjson#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/blitz-js/superjson/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/superjson/-/superjson-2.2.7.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/superjson"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "copy-anything",
+      "version": "4.1.5",
+      "bom-ref": "copy-anything@4.1.5",
+      "author": "Luca Ban - Mesqueeb",
+      "description": "An optimised way to copy'ing an object. A small and simple integration",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/copy-anything@4.1.5",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/mesqueeb/copy-anything.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/mesqueeb/copy-anything#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/mesqueeb/copy-anything/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/copy-anything/-/copy-anything-4.1.5.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/copy-anything"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "react-query",
       "group": "@tanstack",
-      "version": "5.75.5",
-      "bom-ref": "@tanstack/react-query@5.75.5",
+      "version": "5.108.7",
+      "bom-ref": "@tanstack/react-query@5.108.7",
       "author": "tannerlinsley",
       "description": "Hooks for managing, caching and syncing asynchronous and remote data in React",
       "licenses": [
@@ -12741,7 +14284,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40tanstack/react-query@5.75.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTanStack%2Fquery.git#packages/react-query",
+      "purl": "pkg:npm/%40tanstack/react-query@5.108.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTanStack%2Fquery.git#packages/react-query",
       "externalReferences": [
         {
           "url": "git+https://github.com/TanStack/query.git#packages/react-query",
@@ -12763,52 +14306,6 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/@tanstack/react-query"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "query-core",
-      "group": "@tanstack",
-      "version": "5.75.5",
-      "bom-ref": "@tanstack/query-core@5.75.5",
-      "author": "tannerlinsley",
-      "description": "The framework agnostic core that powers TanStack Query",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40tanstack/query-core@5.75.5#packages/query-core",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/TanStack/query.git#packages/query-core",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://tanstack.com/query",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/TanStack/query/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/@tanstack/query-core/-/query-core-5.75.5.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/@tanstack/query-core"
         }
       ]
     },
@@ -72060,8 +73557,8 @@
         "@next-auth/prisma-adapter@1.0.7",
         "@prisma/client@6.8.2",
         "@tabler/icons-react@3.31.0",
-        "@tanstack/react-query-devtools@5.75.5",
-        "@tanstack/react-query@5.75.5",
+        "@tanstack/react-query-devtools@5.108.7",
+        "@tanstack/react-query@5.108.7",
         "@testing-library/dom@10.4.0",
         "@testing-library/jest-dom@6.6.3",
         "@testing-library/react@16.3.0",
@@ -73899,26 +75396,26 @@
     {
       "ref": "@floating-ui/react-dom@1.3.0",
       "dependsOn": [
-        "@floating-ui/dom@1.7.0",
+        "@floating-ui/react-dom@1.3.0|@floating-ui/dom@1.7.0",
         "react-dom@19.1.0",
         "react@19.1.0"
       ]
     },
     {
-      "ref": "@floating-ui/dom@1.7.0",
+      "ref": "@floating-ui/react-dom@1.3.0|@floating-ui/dom@1.7.0",
       "dependsOn": [
-        "@floating-ui/core@1.7.0",
-        "@floating-ui/utils@0.2.9"
+        "@floating-ui/react-dom@1.3.0|@floating-ui/core@1.7.0",
+        "@floating-ui/react-dom@1.3.0|@floating-ui/utils@0.2.9"
       ]
     },
     {
-      "ref": "@floating-ui/core@1.7.0",
+      "ref": "@floating-ui/react-dom@1.3.0|@floating-ui/core@1.7.0",
       "dependsOn": [
-        "@floating-ui/utils@0.2.9"
+        "@floating-ui/react-dom@1.3.0|@floating-ui/utils@0.2.9"
       ]
     },
     {
-      "ref": "@floating-ui/utils@0.2.9"
+      "ref": "@floating-ui/react-dom@1.3.0|@floating-ui/utils@0.2.9"
     },
     {
       "ref": "react-dom@19.1.0",
@@ -74399,25 +75896,261 @@
       "ref": "@tabler/icons@3.31.0"
     },
     {
-      "ref": "@tanstack/react-query-devtools@5.75.5",
+      "ref": "@tanstack/react-query-devtools@5.108.7",
       "dependsOn": [
-        "@tanstack/query-devtools@5.74.7",
-        "@tanstack/react-query@5.75.5",
+        "@tanstack/query-devtools@5.108.7",
+        "@tanstack/react-query@5.108.7",
+        "@types/react@19.1.3",
         "react@19.1.0"
       ]
     },
     {
-      "ref": "@tanstack/query-devtools@5.74.7"
-    },
-    {
-      "ref": "@tanstack/react-query@5.75.5",
+      "ref": "@tanstack/query-devtools@5.108.7",
       "dependsOn": [
-        "@tanstack/query-core@5.75.5",
-        "react@19.1.0"
+        "@kobalte/core@0.13.15",
+        "@solid-primitives/keyed@1.5.3",
+        "@solid-primitives/resize-observer@2.2.2",
+        "@solid-primitives/storage@1.3.11",
+        "@tanstack/match-sorter-utils@9.2.6",
+        "@tanstack/query-core@5.108.7",
+        "@tanstack/solid-virtual@3.14.0",
+        "solid-js@1.9.21",
+        "solid-transition-group@0.2.3",
+        "superjson@2.2.7"
       ]
     },
     {
-      "ref": "@tanstack/query-core@5.75.5"
+      "ref": "@kobalte/core@0.13.15",
+      "dependsOn": [
+        "@floating-ui/dom@1.8.0",
+        "@internationalized/number@3.6.10",
+        "@kobalte/utils@0.9.3",
+        "@solid-primitives/props@3.2.6",
+        "@solid-primitives/resize-observer@2.2.2",
+        "solid-js@1.9.21",
+        "solid-presence@0.2.0",
+        "solid-prevent-scroll@0.1.11"
+      ]
+    },
+    {
+      "ref": "@floating-ui/dom@1.8.0",
+      "dependsOn": [
+        "@floating-ui/core@1.8.0",
+        "@floating-ui/utils@0.2.12"
+      ]
+    },
+    {
+      "ref": "@floating-ui/core@1.8.0",
+      "dependsOn": [
+        "@floating-ui/utils@0.2.12"
+      ]
+    },
+    {
+      "ref": "@floating-ui/utils@0.2.12"
+    },
+    {
+      "ref": "@internationalized/number@3.6.10",
+      "dependsOn": [
+        "@internationalized/number@3.6.10|@swc/helpers@0.5.24"
+      ]
+    },
+    {
+      "ref": "@internationalized/number@3.6.10|@swc/helpers@0.5.24"
+    },
+    {
+      "ref": "@kobalte/utils@0.9.3",
+      "dependsOn": [
+        "@solid-primitives/event-listener@2.4.8",
+        "@solid-primitives/keyed@1.5.3",
+        "@solid-primitives/map@0.4.13",
+        "@solid-primitives/media@2.3.8",
+        "@solid-primitives/props@3.2.6",
+        "@solid-primitives/refs@1.1.6",
+        "@solid-primitives/utils@6.4.3",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/event-listener@2.4.8",
+      "dependsOn": [
+        "@solid-primitives/utils@6.4.3",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/keyed@1.5.3",
+      "dependsOn": [
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/map@0.4.13",
+      "dependsOn": [
+        "@solid-primitives/trigger@1.2.6",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/trigger@1.2.6",
+      "dependsOn": [
+        "@solid-primitives/utils@6.4.3",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/utils@6.4.3",
+      "dependsOn": [
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "solid-js@1.9.21",
+      "dependsOn": [
+        "solid-js@1.9.21|csstype@3.2.4",
+        "seroval-plugins@1.6.12",
+        "seroval@1.6.12"
+      ]
+    },
+    {
+      "ref": "solid-js@1.9.21|csstype@3.2.4"
+    },
+    {
+      "ref": "@solid-primitives/media@2.3.8",
+      "dependsOn": [
+        "@solid-primitives/event-listener@2.4.8",
+        "@solid-primitives/rootless@1.5.6",
+        "@solid-primitives/static-store@0.1.6",
+        "@solid-primitives/utils@6.4.3",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/rootless@1.5.6",
+      "dependsOn": [
+        "@solid-primitives/utils@6.4.3",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/static-store@0.1.6",
+      "dependsOn": [
+        "@solid-primitives/utils@6.4.3",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/props@3.2.6",
+      "dependsOn": [
+        "@solid-primitives/utils@6.4.3",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/refs@1.1.6",
+      "dependsOn": [
+        "@solid-primitives/utils@6.4.3",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/resize-observer@2.2.2",
+      "dependsOn": [
+        "@solid-primitives/event-listener@2.4.8",
+        "@solid-primitives/rootless@1.5.6",
+        "@solid-primitives/static-store@0.1.6",
+        "@solid-primitives/utils@6.4.3",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "solid-presence@0.2.0",
+      "dependsOn": [
+        "@corvu/utils@0.4.2",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@corvu/utils@0.4.2",
+      "dependsOn": [
+        "@floating-ui/dom@1.8.0",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "solid-prevent-scroll@0.1.11",
+      "dependsOn": [
+        "@corvu/utils@0.4.2",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/storage@1.3.11",
+      "dependsOn": [
+        "@solid-primitives/utils@6.4.3",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@tanstack/match-sorter-utils@9.2.6",
+      "dependsOn": [
+        "remove-accents@0.5.0"
+      ]
+    },
+    {
+      "ref": "remove-accents@0.5.0"
+    },
+    {
+      "ref": "@tanstack/query-core@5.108.7"
+    },
+    {
+      "ref": "@tanstack/solid-virtual@3.14.0",
+      "dependsOn": [
+        "@tanstack/virtual-core@3.21.0",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@tanstack/virtual-core@3.21.0"
+    },
+    {
+      "ref": "seroval-plugins@1.6.12",
+      "dependsOn": [
+        "seroval@1.6.12"
+      ]
+    },
+    {
+      "ref": "seroval@1.6.12"
+    },
+    {
+      "ref": "solid-transition-group@0.2.3",
+      "dependsOn": [
+        "@solid-primitives/refs@1.1.6",
+        "@solid-primitives/transition-group@1.1.2",
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "@solid-primitives/transition-group@1.1.2",
+      "dependsOn": [
+        "solid-js@1.9.21"
+      ]
+    },
+    {
+      "ref": "superjson@2.2.7",
+      "dependsOn": [
+        "copy-anything@4.1.5"
+      ]
+    },
+    {
+      "ref": "copy-anything@4.1.5"
+    },
+    {
+      "ref": "@tanstack/react-query@5.108.7",
+      "dependsOn": [
+        "@tanstack/query-core@5.108.7",
+        "@types/react@19.1.3",
+        "react@19.1.0"
+      ]
     },
     {
       "ref": "@testing-library/dom@10.4.0",
@@ -74594,7 +76327,7 @@
     {
       "ref": "@trpc/next@11.36.15",
       "dependsOn": [
-        "@tanstack/react-query@5.75.5",
+        "@tanstack/react-query@5.108.7",
         "@trpc/client@11.36.15",
         "@trpc/react-query@11.36.15",
         "@trpc/server@11.36.15",
@@ -74607,7 +76340,7 @@
     {
       "ref": "@trpc/react-query@11.36.15",
       "dependsOn": [
-        "@tanstack/react-query@5.75.5",
+        "@tanstack/react-query@5.108.7",
         "@trpc/client@11.36.15",
         "@trpc/server@11.36.15",
         "react@19.1.0",
