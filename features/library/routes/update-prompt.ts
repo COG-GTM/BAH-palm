@@ -9,7 +9,7 @@ import { PromptSchema } from '@/features/shared/types';
 import logger from '@/server/logger';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   title: z.string(),
   summary: z.string(),
   description: z.string(),
@@ -22,7 +22,7 @@ const inputSchema = z.object({
 });
 
 const outputSchema = PromptSchema.extend({
-  id: z.string().uuid(),
+  id: z.string().guid(),
 });
 
 export default procedure

@@ -9,7 +9,8 @@ import {
   ThemeIcon,
   Stack,
 } from '@mantine/core';
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 import { IconCheck } from '@tabler/icons-react';
 
 import useGetAvailableModels from '@/features/shared/api/get-available-models';

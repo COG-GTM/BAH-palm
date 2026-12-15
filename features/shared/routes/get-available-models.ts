@@ -6,7 +6,7 @@ const inputSchema = z.object({});
 
 const outputSchema = z.object({
   availableModels: z.array(z.object({
-    id: z.string().uuid(),
+    id: z.string().guid(),
     name: z.string(),
     providerLabel: z.string(),
     aiProviderTypeId: z.number(),

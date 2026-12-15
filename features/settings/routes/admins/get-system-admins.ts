@@ -8,7 +8,7 @@ import getSystemAdmins from '@/features/settings/dal/admins/getSystemAdmins';
 const outputSchema = z.object({
   admins: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       name: z.string(),
       email: z.string().email().nullable(),
     })

@@ -8,12 +8,12 @@ import getKbProvider from '@/features/settings/dal/kb-providers/getKbProvider';
 import sanitizeKbProviderConfig from '@/features/settings/utils/sanitizeKbProviderConfig';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
 });
 
 const outputSchema = z.object({
   kbProvider: z.object({
-    id: z.string().uuid(),
+    id: z.string().guid(),
     label: z.string(),
     kbProviderType: z.nativeEnum(KbProviderType),
     config: z.union([

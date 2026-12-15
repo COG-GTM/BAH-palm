@@ -6,7 +6,7 @@ import { AiAgentType } from '@/features/shared/types/ai-agent';
 const outputSchema = z.object({
   availableAgents: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       label: z.string(),
       description: z.string(),
       type: z.nativeEnum(AiAgentType),

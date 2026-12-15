@@ -1,5 +1,6 @@
 import { useEffect, useState, useContext } from 'react';
-import { useForm, UseFormReturnType, zodResolver } from '@mantine/form';
+import { useForm, UseFormReturnType } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 import { useScrollIntoView } from '@mantine/hooks';
 
 import { useRunPrompt } from '@/features/shared/api/run-prompt';

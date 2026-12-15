@@ -1,6 +1,7 @@
 import { Dispatch, SetStateAction, useEffect, useState } from 'react';
 import { Button, Group, Select, TextInput } from '@mantine/core';
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 import {
   conditionalKbProviderSchema,
   KbProviderConfig,

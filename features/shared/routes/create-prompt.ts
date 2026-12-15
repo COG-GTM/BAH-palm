@@ -10,7 +10,7 @@ const inputSchema = z.object({
 
 const outputSchema = z.object({
   prompt: PromptSchema.extend({
-    id: z.string().uuid(),
+    id: z.string().guid(),
   }),
 });
 

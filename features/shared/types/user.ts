@@ -17,7 +17,7 @@ export function isValidUserRole(role: any): role is UserRole {
 }
 
 export const addAdminFormSchema = z.object({
-  userId: z.string().uuid('A user must be selected'),
+  userId: z.string().guid('A user must be selected'),
 });
 
 export type AddAdminFormValues = z.infer<typeof addAdminFormSchema>;

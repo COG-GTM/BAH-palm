@@ -1,5 +1,6 @@
 import { useContext, useEffect, useState } from 'react';
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 
 import { GeneratePromptInstructions, generatePromptInstructionsSchema } from '@/features/prompt-generator/types';
 import { useGeneratePrompt } from '@/features/prompt-generator/api/generate-prompt';

@@ -8,7 +8,7 @@ export const userGroupFormSchema = z.object({
 export type UserGroupForm = z.infer<typeof userGroupFormSchema>;
 
 export const userGroupSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   label: z.string(),
   joinCode: z.string().nullable().optional(),
   createdAt: z.date(),
@@ -29,8 +29,8 @@ export const UserGroupRoleInputOptions: SelectOption[] = Object.values(UserGroup
 }));
 
 export const userGroupMembershipSchema = z.object({
-  userGroupId : z.string().uuid(),
-  userId: z.string().uuid(),
+  userGroupId : z.string().guid(),
+  userId: z.string().guid(),
   name: z.string(),
   role: z.nativeEnum(UserGroupRole),
   email: z.string().email().nullable(),
@@ -40,7 +40,7 @@ export const userGroupMembershipSchema = z.object({
 export type UserGroupMembership = z.infer<typeof userGroupMembershipSchema>;
 
 export const userGroupMemberFormSchema = z.object({
-  userId: z.string().uuid('A user must be selected'),
+  userId: z.string().guid('A user must be selected'),
   role: z.nativeEnum(UserGroupRole),
 });
 

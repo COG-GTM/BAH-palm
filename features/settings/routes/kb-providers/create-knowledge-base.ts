@@ -8,14 +8,14 @@ import createKnowledgeBase from '@/features/settings/dal/kb-providers/createKnow
 const inputSchema = z.object({
   label: z.string(),
   externalId: z.string(),
-  kbProviderId: z.string().uuid(),
+  kbProviderId: z.string().guid(),
 });
 
 const outputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   label: z.string(),
   externalId: z.string(),
-  kbProviderId: z.string().uuid(),
+  kbProviderId: z.string().guid(),
 });
 
 export default procedure

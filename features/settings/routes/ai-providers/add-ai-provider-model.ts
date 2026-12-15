@@ -11,16 +11,16 @@ const inputSchema = z.object({
   externalId: z.string(),
   costPerMillionInputTokens: z.number(),
   costPerMillionOutputTokens: z.number(),
-  aiProviderId: z.string().uuid(),
+  aiProviderId: z.string().guid(),
 });
 
 const outputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   name: z.string(),
   externalId: z.string(),
   costPerMillionInputTokens: z.number(),
   costPerMillionOutputTokens: z.number(),
-  aiProviderId: z.string().uuid(),
+  aiProviderId: z.string().guid(),
   providerLabel: z.string(),
 });
 

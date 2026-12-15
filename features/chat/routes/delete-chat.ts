@@ -8,11 +8,11 @@ import getChat from '@/features/chat/dal/getChat';
 import deleteChat from '@/features/chat/dal/deleteChat';
 
 const inputSchema = z.object({
-  chatId: z.string().uuid(),
+  chatId: z.string().guid(),
 });
 
 const outputSchema = z.object({
-  chatId: z.string().uuid(),
+  chatId: z.string().guid(),
 });
 
 export default procedure

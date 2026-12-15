@@ -1,6 +1,7 @@
 import { Dispatch, SetStateAction, useEffect, useState } from 'react';
 import { Button, Group, NumberInput, PasswordInput, Select, TextInput } from '@mantine/core';
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 import { AiProviderType, AiProvidersSelectInputOptions, generateConditionalAiProviderSchema } from '@/features/shared/types';
 import useAddAiProvider from '@/features/settings/api/ai-providers/add-ai-provider';
 import { notifications } from '@mantine/notifications';

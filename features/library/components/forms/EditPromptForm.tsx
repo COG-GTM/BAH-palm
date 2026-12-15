@@ -1,4 +1,5 @@
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 import { IconCheck, IconInfoCircle, IconX } from '@tabler/icons-react';
 import {
   Button,

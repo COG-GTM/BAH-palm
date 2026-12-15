@@ -1,4 +1,5 @@
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 import useUpdateAiProvider from '@/features/settings/api/ai-providers/update-ai-provider';
 import { passwordInputPlaceholder } from '@/features/shared/utils';
 import { generateConditionalAiProviderSchema } from '@/features/shared/types';

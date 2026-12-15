@@ -19,9 +19,9 @@ startWorker().catch((err) => {
 export const webPolicyCompliance = procedure
   .input(
     z.object({
-      agentId: z.string().uuid(),
+      agentId: z.string().guid(),
       url: z.string().url(),
-      model: z.string().uuid(),
+      model: z.string().guid(),
       policies: z.array(
         z.object({
           title: z.string(),
@@ -65,7 +65,7 @@ export const webPolicyCompliance = procedure
   });
 
 export const getComplianceStatus = procedure
-  .input(z.object({ agentId: z.string().uuid(), jobId: z.string() }))
+  .input(z.object({ agentId: z.string().guid(), jobId: z.string() }))
   .query(async ({ ctx, input }) => {
     const agents = await getAvailableAgents(ctx.userId);
     const agent = agents.find(agent => agent.id === input.agentId && agent.type === AiAgentType.CERTA);

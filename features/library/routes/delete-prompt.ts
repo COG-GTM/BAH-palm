@@ -7,7 +7,7 @@ import getPrompt from '@/features/library/dal/getPrompt';
 import logger from '@/server/logger';
 
 const inputSchema = z.object({
-  promptId: z.string().uuid(),
+  promptId: z.string().guid(),
 });
 
 const outputSchema = z.object({

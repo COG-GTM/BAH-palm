@@ -6,11 +6,11 @@ import deleteAiProviderModel from '@/features/settings/dal/ai-providers/deleteAi
 import updateSystemConfigDefaultModel from '@/features/settings/dal/system-configurations/updateSystemConfigDefaultModel';
 
 const inputSchema = z.object({
-  modelId: z.string().uuid(),
+  modelId: z.string().guid(),
 });
 
 const outputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
 });
 
 export default procedure

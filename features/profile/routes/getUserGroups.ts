@@ -7,7 +7,7 @@ import { UserGroupRole } from '@/features/shared/types/user-group';
 const outputSchema = z.object({
   userGroups: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       label: z.string(),
       role: z.nativeEnum(UserGroupRole),
     })

@@ -6,18 +6,18 @@ import updateCertaPolicy from '@/features/settings/dal/ai-agents/certa/updateCer
 import { Forbidden } from '@/features/shared/errors/routeErrors';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   title: z.string(),
   content: z.string(),
   requirements: z.string(),
 });
 
 const outputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   title: z.string(),
   content: z.string(),
   requirements: z.string(),
-  aiAgentId: z.string().uuid(),
+  aiAgentId: z.string().guid(),
 });
 
 export default procedure

@@ -8,7 +8,7 @@ import getIsUserGroupLead from '@/features/shared/dal/getIsUserGroupLead';
 const outputSchema = z.object({
   userGroups: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       label: z.string(),
       createdAt: z.date(),
       updatedAt: z.date(),

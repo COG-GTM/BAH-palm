@@ -1,5 +1,6 @@
 import { act, render, renderHook, screen } from '@testing-library/react';
-import { useForm, UseFormReturnType, zodResolver } from '@mantine/form';
+import { useForm, UseFormReturnType } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 
 import { RunPromptForm, runPromptFormSchema } from '@/features/shared/types';
 import InstructionsAndParameters from './InstructionsAndParameters';

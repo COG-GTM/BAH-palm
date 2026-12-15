@@ -21,7 +21,7 @@ export const bedrockConfigSchema = {
 };
 
 //The following creates a conditional schema for validation based on the AI Provider
-export const generateConditionalSchema = (aiProvider: SelectOption, baseSchema: z.ZodObject<{ aiProvider: z.ZodNumber; }, 'strip', z.ZodTypeAny, { aiProvider: number; }, { aiProvider: number; }>) => {
+export const generateConditionalSchema = (aiProvider: SelectOption, baseSchema: z.ZodObject<{ aiProvider: z.ZodNumber | z.ZodCoercedNumber; }>) => {
   switch (aiProvider.value) {
     case AiProviderType.OpenAi.toString():
     case AiProviderType.Anthropic.toString():

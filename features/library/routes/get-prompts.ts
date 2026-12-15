@@ -20,7 +20,7 @@ const getPrompts = procedure
     z.object({
       prompts: z.array(
         PromptSchema.extend({
-          id: z.string().uuid(),
+          id: z.string().guid(),
         })
       ),
     })

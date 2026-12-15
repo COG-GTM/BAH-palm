@@ -76,7 +76,7 @@ export const kbProviderFormSchema = baseKbProviderSchema.extend({
 });
 
 export const kbProviderSchema = kbProviderFormSchema.extend({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   createdAt: z.date(),
   updatedAt: z.date(),
 });
@@ -88,8 +88,8 @@ export const knowledgeBaseFormSchema = z.object({
 });
 
 export const knowledgeBaseSchema = knowledgeBaseFormSchema.extend({
-  id: z.string().uuid(),
-  kbProviderId: z.string().uuid(),
+  id: z.string().guid(),
+  kbProviderId: z.string().guid(),
   createdAt: z.date(),
   updatedAt: z.date(),
 });

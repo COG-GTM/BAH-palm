@@ -8,15 +8,15 @@ import getUserGroupMemberships from '@/features/settings/dal/user-groups/getUser
 import getUsers from '@/features/settings/dal/shared/getUsers';
 
 const inputSchema = z.object({
-  userGroupId: z.string().uuid(),
-  userId: z.string().uuid().optional(),
+  userGroupId: z.string().guid(),
+  userId: z.string().guid().optional(),
   searchQuery: z.string(),
 });
 
 const outputSchema = z.object({
   usersGroupMembershipStatus: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       name: z.string(),
       email: z.string().email().nullable(),
       description: z.string().optional(),

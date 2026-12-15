@@ -6,7 +6,7 @@ import updateAiAgent from '@/features/settings/dal/ai-agents/updateAiAgent';
 import { AiAgentType } from '@/features/shared/types';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   label: z.string(),
   description: z.string(),
   type: z.nativeEnum(AiAgentType),
@@ -14,7 +14,7 @@ const inputSchema = z.object({
 
 const outputSchema = z.object({
   aiAgent: z.object({
-    id: z.string().uuid(),
+    id: z.string().guid(),
     label: z.string(),
     description: z.string(),
     type: z.nativeEnum(AiAgentType),

@@ -9,7 +9,7 @@ import { Forbidden } from '@/features/shared/errors/routeErrors';
 const outputSchema = z.object({
   providers: z.array(
       z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       label: z.string(),
       providerType: z.nativeEnum(DocumentUploadProviderType),
       sourceUri: z.string(),

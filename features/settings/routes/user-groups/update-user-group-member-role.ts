@@ -8,13 +8,13 @@ import updateUserGroupMemberRole from '@/features/settings/dal/user-groups/updat
 import getUser from '@/features/settings/dal/shared/getUser';
 
 const inputSchema = z.object({
-  userGroupId: z.string().uuid(),
-  userId: z.string().uuid(),
+  userGroupId: z.string().guid(),
+  userId: z.string().guid(),
   role: z.nativeEnum(UserGroupRole),
 });
 const outputSchema = z.object({
-  userGroupId: z.string().uuid(),
-  userId: z.string().uuid(),
+  userGroupId: z.string().guid(),
+  userId: z.string().guid(),
   role: z.nativeEnum(UserGroupRole),
 });
 export default procedure

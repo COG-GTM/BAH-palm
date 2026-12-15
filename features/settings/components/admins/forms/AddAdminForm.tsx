@@ -1,7 +1,8 @@
 import { Dispatch, LegacyRef, SetStateAction, forwardRef, useState } from 'react';
 import { useSession } from 'next-auth/react';
 import { Button, Group, Select, Text } from '@mantine/core';
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 import { useDebouncedValue } from '@mantine/hooks';
 import { notifications } from '@mantine/notifications';
 import { IconX } from '@tabler/icons-react';

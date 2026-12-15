@@ -6,8 +6,8 @@ import getChats from '@/features/chat/dal/getChats';
 const outputSchema = z.object({
   chats: z.array(
     z.object({
-      id: z.string().uuid(),
-      userId: z.string().uuid(),
+      id: z.string().guid(),
+      userId: z.string().guid(),
       modelId: z.string().nullable(),
       promptId: z.string().nullable(),
       summary: z.string().nullable(),

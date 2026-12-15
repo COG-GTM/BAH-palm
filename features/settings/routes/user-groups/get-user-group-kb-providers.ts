@@ -8,13 +8,13 @@ import { UserGroupRole } from '@/features/shared/types/user-group';
 import getUserGroupKbProviders from '@/features/settings/dal/user-groups/getUserGroupKbProviders';
 
 const inputSchema = z.object({
-  userGroupId: z.string().uuid(),
+  userGroupId: z.string().guid(),
 });
 
 const outputSchema = z.object({
   userGroupKbProviders: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
     })
   ),
 });

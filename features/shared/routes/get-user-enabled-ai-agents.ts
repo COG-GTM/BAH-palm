@@ -7,7 +7,7 @@ import { Unauthorized } from '@/features/shared/errors/routeErrors';
 const outputSchema = z.object({
   enabledAiAgents: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       label: z.string(),
       description: z.string(),
     })

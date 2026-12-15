@@ -54,7 +54,7 @@ export default function PromptTagsMultiSelect({ form }: PromptTagsMultiSelectPro
       return sanitizedQuery;
     } catch (e) {
       if (e instanceof z.ZodError) {
-        const error = e.errors[0];
+        const error = e.issues[0];
         form.setFieldError('tags', error.message);
       }
 

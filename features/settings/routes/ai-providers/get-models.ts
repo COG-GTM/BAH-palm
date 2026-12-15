@@ -9,7 +9,7 @@ import { TOKEN_COST_RATE } from '@/features/shared/utils';
 const outputSchema = z.object({
   models: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       aiProviderId: z.string(),
       providerLabel: z.string(),
       name: z.string(),

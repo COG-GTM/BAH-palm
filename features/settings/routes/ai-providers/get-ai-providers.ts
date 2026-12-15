@@ -9,7 +9,7 @@ const inputSchema = z.object({});
 
 const outputSchema = z.object({
   aiProviders: z.array(z.object({
-    id: z.string().uuid(),
+    id: z.string().guid(),
     label: z.string(),
     typeId: z.number().optional(),
     createdAt: z.date(),

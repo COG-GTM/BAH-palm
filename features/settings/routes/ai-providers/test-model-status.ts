@@ -7,7 +7,7 @@ import { MessageRole } from '@/features/chat/types/message';
 const testMessage = 'I am sending a test message.';
 
 const inputSchema = z.object({
-  modelId: z.string().uuid(),
+  modelId: z.string().guid(),
 });
 
 const outputSchema = z.object({

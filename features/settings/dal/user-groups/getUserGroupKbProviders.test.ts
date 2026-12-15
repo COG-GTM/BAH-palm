@@ -94,11 +94,11 @@ describe('getUserGroupKbProvider', () => {
       'User group Knowledge base providers config is invalid',
       expect.objectContaining({
         name: 'ZodError',
-        errors: expect.arrayContaining([
+        issues: expect.arrayContaining([
           expect.objectContaining({
             code: 'invalid_union',
             message: 'Invalid input',
-            unionErrors: expect.anything(),
+            errors: expect.anything(),
           }),
         ]),
       })

@@ -7,7 +7,7 @@ import { AiAgentType } from '@/features/shared/types';
 import { Forbidden } from '@/features/shared/errors/routeErrors';
 
 export const getResearchJobResults = procedure
-  .input(z.object({ agentId: z.string().uuid(), jobId: z.string() }))
+  .input(z.object({ agentId: z.string().guid(), jobId: z.string() }))
   .query(async ({ ctx, input }) => {
     const agents = await getAvailableAgents(ctx.userId);
     const agent = agents.find((agent) => agent.id === input.agentId && agent.type === AiAgentType.RADAR);

@@ -8,14 +8,14 @@ import getChat from '@/features/chat/dal/getChat';
 import updateMessage from '@/features/chat/dal/updateMessage';
 
 const inputSchema = z.object({
-  messageId: z.string().uuid(),
+  messageId: z.string().guid(),
   content: z.string().min(1),
 });
 
 const outputSchema = z.object({
   content: z.string(),
-  chatMessageId: z.string().uuid(),
-  chatId: z.string().uuid(),
+  chatMessageId: z.string().guid(),
+  chatId: z.string().guid(),
 });
 
 export default procedure

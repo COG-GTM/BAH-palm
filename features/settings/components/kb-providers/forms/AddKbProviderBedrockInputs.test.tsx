@@ -1,5 +1,6 @@
 import { render, renderHook } from '@testing-library/react';
-import { useForm, UseFormReturnType, zodResolver } from '@mantine/form';
+import { useForm, UseFormReturnType } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 
 import { AddKbProviderBedrockInputs } from './AddKbProviderBedrockInputs';
 import { conditionalKbProviderSchema, KbProviderForm, KbProviderType } from '@/features/shared/types';

@@ -13,7 +13,7 @@ import sanitizeKbProviderConfig
   from '@/features/settings/utils/sanitizeKbProviderConfig';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   label: z.string(),
   config: z.union([
     z.object({

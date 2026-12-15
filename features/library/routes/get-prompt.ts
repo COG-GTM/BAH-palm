@@ -16,7 +16,7 @@ const getPrompt = procedure
   .output(
     z.object({
       prompt: PromptSchema.extend({
-        id: z.string().uuid(),
+        id: z.string().guid(),
       }),
     })
   )

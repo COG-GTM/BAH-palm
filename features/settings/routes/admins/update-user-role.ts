@@ -7,12 +7,12 @@ import updateUserRole from '@/features/settings/dal/admins/updateUserRole';
 import getUser from '@/features/settings/dal/shared/getUser';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   role: z.nativeEnum(UserRole),
 });
 
 const outputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   name: z.string(),
   email: z.string().email().nullable(),
   role: z.nativeEnum(UserRole),

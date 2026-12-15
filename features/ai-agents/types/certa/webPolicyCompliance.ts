@@ -3,7 +3,7 @@ import { z } from 'zod';
 export const policyComplianceSchema = z.object({
   url: z.string().url('Must start with \'http:\' or \'https:\''),
   policy: z.array(z.string().min(1)).min(1, 'You must select at least one policy'),
-  model: z.string().uuid('You must select a model'),
+  model: z.string().guid('You must select a model'),
   instructions: z.string(),
 });
 

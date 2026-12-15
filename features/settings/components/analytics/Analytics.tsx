@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Button, Group, Stack } from '@mantine/core';
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 import { notifications } from '@mantine/notifications';
 import { IconDownload, IconSearch, IconX } from '@tabler/icons-react';
 

@@ -1,7 +1,8 @@
 import { Dispatch, SetStateAction, useMemo, forwardRef, useState } from 'react';
 import { Group, MultiSelect, MultiSelectValueProps, Select, TextInput, Title, ThemeIcon, Button, Popover, Textarea } from '@mantine/core';
 import { IconAdjustmentsHorizontal, IconCheck, IconDownload } from '@tabler/icons-react';
-import { useForm, zodResolver } from '@mantine/form';
+import { useForm } from '@mantine/form';
+import { zodResolver } from '@/features/shared/utils/zodResolver';
 
 import useGetAvailableModels from '@/features/shared/api/get-available-models';
 import { policyComplianceSchema, PolicyCompliance, Policy } from '@/features/ai-agents/types/certa/webPolicyCompliance';

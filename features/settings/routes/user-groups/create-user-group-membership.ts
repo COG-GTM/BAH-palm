@@ -13,8 +13,8 @@ import getUser from '@/features/settings/dal/shared/getUser';
 import getUserGroup from '@/features/settings/dal/user-groups/getUserGroup';
 
 const inputSchema = z.object({
-  userGroupId: z.string().uuid(),
-  userId: z.string().uuid(),
+  userGroupId: z.string().guid(),
+  userId: z.string().guid(),
   role: z.nativeEnum(UserGroupRole),
 });
 

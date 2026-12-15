@@ -7,9 +7,9 @@ import { Unauthorized } from '@/features/shared/errors/routeErrors';
 const outputSchema = z.object({
   userKnowledgeBases: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       label: z.string(),
-      kbProviderId: z.string().uuid(),
+      kbProviderId: z.string().guid(),
       kbProviderLabel: z.string(),
     })
   ),

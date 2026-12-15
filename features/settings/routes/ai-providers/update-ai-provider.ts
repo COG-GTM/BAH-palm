@@ -7,7 +7,7 @@ import { AiProviderType, hasApiEndpoint, isBedrockConfig } from '@/features/shar
 import { TOKEN_COST_RATE } from '@/features/shared/utils';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
   label: z.string(),
   apiKey: z.string(),
   apiEndpoint: z.string(),

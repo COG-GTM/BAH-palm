@@ -7,7 +7,7 @@ import getUserGroupMembership from '@/features/settings/dal/user-groups/getUserG
 import getUserGroup from '@/features/settings/dal/user-groups/getUserGroup';
 
 const inputSchema = z.object({
-  id: z.string().uuid(),
+  id: z.string().guid(),
 });
 
 export default procedure

@@ -8,14 +8,14 @@ import getMessages from '@/features/chat/dal/getMessages';
 import { ContextType } from '@/features/chat/types/message';
 
 const inputSchema = z.object({
-  chatId: z.string().uuid(),
+  chatId: z.string().guid(),
 });
 
 const outputSchema = z.object({
-  chatId: z.string().uuid(),
+  chatId: z.string().guid(),
   messages: z.array(
     z.object({
-      id: z.string().uuid(),
+      id: z.string().guid(),
       role: z.string(),
       content: z.string(),
       messagedAt: z.date(),
@@ -23,13 +23,13 @@ const outputSchema = z.object({
         z.discriminatedUnion('contextType', [
           z.object({
             contextType: z.literal(ContextType.KNOWLEDGE_BASE),
-            knowledgeBaseId: z.string().uuid(),
+            knowledgeBaseId: z.string().guid(),
             sourceLabel: z.string(),
             citation: z.string(),
           }),
           z.object({
             contextType: z.literal(ContextType.DOCUMENT_LIBRARY),
-            documentId: z.string().uuid(),
+            documentId: z.string().guid(),
             sourceLabel: z.string(),
             citation: z.string(),
           }),
@@ -37,8 +37,8 @@ const outputSchema = z.object({
       ),
       artifacts: z.array(
         z.object({
-          id: z.string().uuid(),
-          chatMessageId: z.string().uuid(),
+          id: z.string().guid(),
+          chatMessageId: z.string().guid(),
           label: z.string(),
           content: z.string(),
           fileExtension: z.string(),
@@ -47,8 +47,8 @@ const outputSchema = z.object({
       ),
       followUps: z.array(
         z.object({
-          id: z.string().uuid(),
-          chatMessageId: z.string().uuid(),
+          id: z.string().guid(),
+          chatMessageId: z.string().guid(),
           content: z.string(),
           createdAt: z.date(),
           updatedAt: z.date(),

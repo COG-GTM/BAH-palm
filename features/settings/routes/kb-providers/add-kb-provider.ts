@@ -29,7 +29,7 @@ const inputSchema = z.object({
 });
 const outputSchema = z.object({
   kbProvider: z.object({
-    id: z.string().uuid(),
+    id: z.string().guid(),
     label: z.string(),
     kbProviderType: z.nativeEnum(KbProviderType),
     config: z.union([
