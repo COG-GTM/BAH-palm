@@ -22,7 +22,7 @@ describe('useSafeExitModal', () => {
     (useRouter as jest.Mock).mockReturnValue(router);
     const { result } = renderHook(useSafeExitModal);
     result.current.openModal('/test');
-    expect(router.push).toBeCalledWith('/test');
+    expect(router.push).toHaveBeenCalledWith('/test');
   });
 });
 

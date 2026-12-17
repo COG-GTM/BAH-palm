@@ -53,8 +53,8 @@ describe('deleteUserGroup route', () => {
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.deleteUserGroup({ id: mockUserGroupId })).resolves.toEqual(mockResolve);
 
-    expect(deleteUserGroup).toBeCalledWith(mockUserGroupId);
-    expect(ctx.auditor.createAuditRecord).toBeCalledWith({
+    expect(deleteUserGroup).toHaveBeenCalledWith(mockUserGroupId);
+    expect(ctx.auditor.createAuditRecord).toHaveBeenCalledWith({
       outcome: 'SUCCESS',
       description: `User ${mockCurrentUser.name} deleted user group ${mockUserGroup.label}`,
       event: 'DELETE_USER_GROUP',
@@ -67,8 +67,8 @@ describe('deleteUserGroup route', () => {
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.deleteUserGroup({ id: mockUserGroupId })).rejects.toThrow(mockError);
 
-    expect(deleteUserGroup).not.toBeCalled();
-    expect(ctx.auditor.createAuditRecord).toBeCalledWith({
+    expect(deleteUserGroup).not.toHaveBeenCalled();
+    expect(ctx.auditor.createAuditRecord).toHaveBeenCalledWith({
       outcome: 'WARN',
       description: `User ${mockCurrentUser.name} attempted to delete user group ${mockUserGroup.label} but lacked permissions`,
       event: 'DELETE_USER_GROUP',
@@ -92,7 +92,7 @@ describe('deleteUserGroup route', () => {
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.deleteUserGroup({ id: mockUserGroupId })).rejects.toThrow('Error deleting user group');
 
-    expect(ctx.auditor.createAuditRecord).toBeCalledWith({
+    expect(ctx.auditor.createAuditRecord).toHaveBeenCalledWith({
       outcome: 'ERROR',
       description: `User ${mockCurrentUser.name} failed to delete user group ${mockUserGroup.label}: ${mockPrismaError.message}`,
       event: 'DELETE_USER_GROUP',

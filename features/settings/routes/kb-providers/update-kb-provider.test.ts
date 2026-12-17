@@ -58,7 +58,7 @@ describe('update-kb-provider', () => {
         },
       },
     });
-    expect(updateKbProvider).toBeCalledWith(mockInput);
+    expect(updateKbProvider).toHaveBeenCalledWith(mockInput);
   });
 
   it('does not allow a UserRole.User user to update KB provider', async () => {
@@ -67,7 +67,7 @@ describe('update-kb-provider', () => {
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.updateKbProvider(mockInput)).rejects.toThrow(error);
 
-    expect(updateKbProvider).not.toBeCalled();
+    expect(updateKbProvider).not.toHaveBeenCalled();
   });
 
   it('throws an error if the config does not match the expected schema after omitting API keys', async () => {

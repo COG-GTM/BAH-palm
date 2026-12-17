@@ -93,7 +93,7 @@ describe('DeleteUserGroupModal', () => {
     fireEvent.click(screen.getByText('Delete'));
 
     await waitFor(() => {
-      expect(mockDeleteUserGroup).toBeCalled();
+      expect(mockDeleteUserGroup).toHaveBeenCalled();
     });
 
     expect(notifications.show).toHaveBeenCalledWith({

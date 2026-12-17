@@ -115,7 +115,7 @@ describe('DeleteKnowledgeBaseModal', () => {
     fireEvent.click(screen.getByText('Delete'));
 
     await waitFor(() => {
-      expect(deleteKnowledgeBaseMock).toBeCalled();
+      expect(deleteKnowledgeBaseMock).toHaveBeenCalled();
       expect(notifications.show).toHaveBeenCalledWith({
         title: 'Failed to Delete Knowledge Base',
         message: errorMessage || 'There was a problem deleting the knowledge base',

@@ -75,6 +75,6 @@ describe('buildProvider', () => {
 
     await expect(
       buildProvider(db, mockProvider)
-    ).rejects.toThrowError();
+    ).rejects.toThrow();
   });
 });

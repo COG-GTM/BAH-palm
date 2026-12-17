@@ -104,7 +104,7 @@ describe('UserGroups', () => {
     const actionIcon = getByTestId('create-user-group-button');
     fireEvent.click(actionIcon);
 
-    expect(openMock).toBeCalled();
+    expect(openMock).toHaveBeenCalled();
   });
 
   it('renders UserGroupsAsAdminTable if user is Admin', () => {

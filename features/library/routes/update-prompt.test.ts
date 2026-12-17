@@ -95,7 +95,7 @@ describe('UpdatePromptRoute', () => {
     const caller = libraryRouter.createCaller(ctx);
     await expect(caller.updatePrompt(mockInput)).resolves.toEqual(mockUpdatePromptReturn);
 
-    expect(updatePrompt).toBeCalledWith(mockInput);
+    expect(updatePrompt).toHaveBeenCalledWith(mockInput);
   });
 
   it('lets a creator update their own prompt', async () => {
@@ -107,7 +107,7 @@ describe('UpdatePromptRoute', () => {
     const caller = libraryRouter.createCaller(ctx);
     await expect(caller.updatePrompt(mockInput)).resolves.toEqual(mockUpdatePromptReturn);
 
-    expect(updatePrompt).toBeCalledWith(mockInput);
+    expect(updatePrompt).toHaveBeenCalledWith(mockInput);
   });
 
   it('throws error if user is not prompt creator or an admin', async () => {
@@ -117,6 +117,6 @@ describe('UpdatePromptRoute', () => {
     await expect(caller.updatePrompt(mockInput)).rejects.toThrow('You do not have permission to edit this prompt.');
     expect(logger.error).toHaveBeenCalled();
 
-    expect(updatePrompt).not.toBeCalled();
+    expect(updatePrompt).not.toHaveBeenCalled();
   });
 });

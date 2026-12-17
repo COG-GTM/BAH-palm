@@ -68,7 +68,7 @@ describe('UserGroupAsAdminRow', () => {
 
     fireEvent.click(deleteButton);
 
-    expect(mockOpenModal).toBeCalled();
+    expect(mockOpenModal).toHaveBeenCalled();
   });
 
 });

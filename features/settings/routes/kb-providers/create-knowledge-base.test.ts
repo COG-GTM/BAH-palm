@@ -41,7 +41,7 @@ describe('createKnowledgeBaseRoute', () => {
       caller.createKnowledgeBase(mockInput)
     ).resolves.toEqual(mockReturnValue);
 
-    expect(createKnowledgeBase).toBeCalledWith(mockInput);
+    expect(createKnowledgeBase).toHaveBeenCalledWith(mockInput);
   });
 
   it('should not create knowledge base if user is not Admin', async () => {
@@ -56,6 +56,6 @@ describe('createKnowledgeBaseRoute', () => {
       caller.createKnowledgeBase(mockInput)
     ).rejects.toThrow(mockError);
 
-    expect(createKnowledgeBase).not.toBeCalled();
+    expect(createKnowledgeBase).not.toHaveBeenCalled();
   });
 });

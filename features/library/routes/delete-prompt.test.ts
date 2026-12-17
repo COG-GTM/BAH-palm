@@ -56,8 +56,8 @@ describe('deletePrompt', () => {
       mockDeletePromptReturn
     );
 
-    expect(getPrompt).toBeCalledWith(mockInput);
-    expect(deletePrompt).toBeCalledWith(mockInput);
+    expect(getPrompt).toHaveBeenCalledWith(mockInput);
+    expect(deletePrompt).toHaveBeenCalledWith(mockInput);
   });
 
   it('should throw error if there are no values', async () => {
@@ -70,7 +70,7 @@ describe('deletePrompt', () => {
       new Error('Error deleting prompt')
     );
 
-    expect(deletePrompt).toBeCalledWith(mockInput);
+    expect(deletePrompt).toHaveBeenCalledWith(mockInput);
   });
 
   it('should delete prompt if user is the owner', async () => {
@@ -88,8 +88,8 @@ describe('deletePrompt', () => {
       mockDeletePromptReturn
     );
 
-    expect(getPrompt).toBeCalledWith(mockInput);
-    expect(deletePrompt).toBeCalledWith(mockInput);
+    expect(getPrompt).toHaveBeenCalledWith(mockInput);
+    expect(deletePrompt).toHaveBeenCalledWith(mockInput);
   });
 
   it('should throw error if user is not admin and not the owner', async () => {
@@ -106,7 +106,7 @@ describe('deletePrompt', () => {
     );
     expect(logger.error).toHaveBeenCalled();
 
-    expect(getPrompt).toBeCalledWith(mockInput);
-    expect(deletePrompt).not.toBeCalled();
+    expect(getPrompt).toHaveBeenCalledWith(mockInput);
+    expect(deletePrompt).not.toHaveBeenCalled();
   });
 });

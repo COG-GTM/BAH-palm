@@ -29,6 +29,8 @@ const customJestConfig = {
     'remark-gfm': '<rootDir>/test/__mocks__/mermaid/remark-gfm.js',
     'rehype-raw': '<rootDir>/test/__mocks__/mermaid/rehype-raw.js',
     '^@/(.*)$': '<rootDir>/$1',
+    '^@aws-sdk/core/(.+)$': '<rootDir>/node_modules/@aws-sdk/core/dist-cjs/submodules/$1/index.js',
+    '^@smithy/core/(.+)$': '<rootDir>/node_modules/@smithy/core/dist-cjs/submodules/$1/index.js',
     '^ioredis$': '<rootDir>/__mocks__/ioredis.ts',
     '^tiktoken$': '<rootDir>/__mocks__/tiktoken.ts',
   },

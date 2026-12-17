@@ -23,7 +23,7 @@ describe('getUserGroupMembershipRole', () => {
     const result = await getUserGroupMembership(userId, userGroupId);
 
     expect(result).toEqual({ userGroupId, userId, role: mockRole });
-    expect(db.userGroupMembership.findUnique).toBeCalled();
+    expect(db.userGroupMembership.findUnique).toHaveBeenCalled();
   });
   it('should throw an error if the user group membership role is not found', async () => {
     const userId = 'testUserId';
@@ -34,6 +34,6 @@ describe('getUserGroupMembershipRole', () => {
     await expect(getUserGroupMembership(userId, userGroupId)).resolves.toBe(
       null,
     );
-    expect(db.userGroupMembership.findUnique).toBeCalled();
+    expect(db.userGroupMembership.findUnique).toHaveBeenCalled();
   });
 });

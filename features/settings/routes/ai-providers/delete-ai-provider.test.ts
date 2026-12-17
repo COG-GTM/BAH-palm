@@ -28,8 +28,8 @@ describe('deleteAiProviderRoute', () => {
 
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.deleteAiProvider(input)).resolves.toEqual(mockReturnValue);
-    expect(deleteAiProviderDal).toBeCalledWith(input.providerId);
-    expect(updateSystemConfigDefaultModel).toBeCalledWith();
+    expect(deleteAiProviderDal).toHaveBeenCalledWith(input.providerId);
+    expect(updateSystemConfigDefaultModel).toHaveBeenCalledWith();
   });
 
   it('should throw an error if user is not an admin', async () => {
@@ -37,6 +37,6 @@ describe('deleteAiProviderRoute', () => {
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.deleteAiProvider(input)).rejects.toThrow(TRPCError);
 
-    expect(deleteAiProviderDal).not.toBeCalled();
+    expect(deleteAiProviderDal).not.toHaveBeenCalled();
   });
 });

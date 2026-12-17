@@ -62,14 +62,14 @@ describe('add-ai-provider-model', () => {
       costPerMillionOutputTokens: mockCostPerOutputToken * 1_000_000,
     });
 
-    expect(addAiProviderModel).toBeCalledWith({
+    expect(addAiProviderModel).toHaveBeenCalledWith({
       name: mockName,
       aiProviderId: mockAiProviderId,
       externalId: mockExternalId,
       costPerInputToken: 0,
       costPerOutputToken: 0,
     });
-    expect(updateSystemConfigDefaultModel).toBeCalledWith(mockDBValue.id);
+    expect(updateSystemConfigDefaultModel).toHaveBeenCalledWith(mockDBValue.id);
   });
 
   it('does not allow a UserRole.User user to add a new AI provider model', async () => {
@@ -81,6 +81,6 @@ describe('add-ai-provider-model', () => {
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.addAiProviderModel(mockInput)).rejects.toThrow(error);
 
-    expect(addAiProviderModel).not.toBeCalled();
+    expect(addAiProviderModel).not.toHaveBeenCalled();
   });
 });

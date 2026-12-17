@@ -41,7 +41,7 @@ describe('BedrockSource', () => {
 
     it('should throw an error when accessKeyId is missing', () => {
       const mockResponse = new Error('Invalid or missing parameters for Kb Provider');
-      expect(() => new BedrockSource(mockInvalidConfig)).toThrowError(mockResponse);
+      expect(() => new BedrockSource(mockInvalidConfig)).toThrow(mockResponse);
     });
   });
 

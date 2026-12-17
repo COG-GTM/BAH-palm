@@ -47,6 +47,6 @@ describe('KbProviders', () => {
     const actionIcon = screen.getByTestId('add-kb-provider-button');
     fireEvent.click(actionIcon);
 
-    expect(mockOpen).toBeCalled();
+    expect(mockOpen).toHaveBeenCalled();
   });
 });

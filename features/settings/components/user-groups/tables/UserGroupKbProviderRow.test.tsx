@@ -101,7 +101,7 @@ describe('UserGroupKbProviderRow', () => {
     fireEvent.click(switchComponent);
 
     await waitFor(() => {
-      expect(updateUserGroupKbProviders).toBeCalledWith({
+      expect(updateUserGroupKbProviders).toHaveBeenCalledWith({
         userGroupId: mockUserGroupId,
         kbProviderId: mockKbProvider.id,
         enabled: !mockIsEnabled,
@@ -128,7 +128,7 @@ describe('UserGroupKbProviderRow', () => {
     fireEvent.click(switchComponent);
 
     await waitFor(() => {
-      expect(updateUserGroupKbProviders).toBeCalledWith({
+      expect(updateUserGroupKbProviders).toHaveBeenCalledWith({
         userGroupId: mockUserGroupId, kbProviderId: mockKbProvider.id, enabled: !mockIsEnabled,
       });
       expect(notifications.show).toHaveBeenCalledWith({

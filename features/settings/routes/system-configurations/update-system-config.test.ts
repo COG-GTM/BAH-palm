@@ -267,7 +267,7 @@ describe('updateSystemConfig', () => {
     };
     const caller = settingsRouter.createCaller(ctx);
 
-    await expect(caller.updateSystemConfig(input)).rejects.toThrowError(
+    await expect(caller.updateSystemConfig(input)).rejects.toThrow(
       TRPCError
     );
 
@@ -287,7 +287,7 @@ describe('updateSystemConfig', () => {
     };
     const caller = settingsRouter.createCaller(ctx);
 
-    await expect(caller.updateSystemConfig(input)).rejects.toThrowError(
+    await expect(caller.updateSystemConfig(input)).rejects.toThrow(
       TRPCError
     );
 
@@ -307,7 +307,7 @@ describe('updateSystemConfig', () => {
     };
     const caller = settingsRouter.createCaller(ctx);
 
-    await expect(caller.updateSystemConfig(input)).rejects.toThrowError(
+    await expect(caller.updateSystemConfig(input)).rejects.toThrow(
       TRPCError
     );
 
@@ -327,7 +327,7 @@ describe('updateSystemConfig', () => {
     };
     const caller = settingsRouter.createCaller(ctx);
 
-    await expect(caller.updateSystemConfig(input)).rejects.toThrowError(
+    await expect(caller.updateSystemConfig(input)).rejects.toThrow(
       TRPCError
     );
 

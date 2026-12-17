@@ -44,7 +44,7 @@ describe('updateKnowledgeBaseRoute', () => {
       mockReturnValue
     );
 
-    expect(updateKnowledgeBase).toBeCalledWith(mockInput);
+    expect(updateKnowledgeBase).toHaveBeenCalledWith(mockInput);
   });
 
   it('should not update knowledge base if user is not an Admin', async () => {
@@ -76,6 +76,6 @@ describe('updateKnowledgeBaseRoute', () => {
       new Error('Error updating knowledge base')
     );
 
-    expect(updateKnowledgeBase).toBeCalledWith(mockInput);
+    expect(updateKnowledgeBase).toHaveBeenCalledWith(mockInput);
   });
 });
