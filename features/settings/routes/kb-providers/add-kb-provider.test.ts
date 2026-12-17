@@ -74,7 +74,7 @@ describe('add-kb-provider', () => {
 
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.addKbProvider(mockProvider)).rejects.toThrow(error);
-    expect(createKbProvider).not.toBeCalled();
+    expect(createKbProvider).not.toHaveBeenCalled();
   });
 
   it('should throw an error when the DAL throws an error', async () => {
@@ -122,7 +122,7 @@ describe('add-kb-provider', () => {
         caller.addKbProvider(mockInput)
       ).rejects.toThrow(errorMessage);
 
-      expect(createKbProvider).not.toBeCalled();
+      expect(createKbProvider).not.toHaveBeenCalled();
     });
 
     it('handles invalid config for bedrock', async () => {
@@ -135,8 +135,8 @@ describe('add-kb-provider', () => {
       const caller = settingsRouter.createCaller(ctx);
       await expect(
         caller.addKbProvider(mockInput)
-      ).rejects.toThrowError();
-      expect(createKbProvider).not.toBeCalled();
+      ).rejects.toThrow();
+      expect(createKbProvider).not.toHaveBeenCalled();
     });
   });
 });

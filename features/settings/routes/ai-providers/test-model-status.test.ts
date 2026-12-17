@@ -59,8 +59,8 @@ describe('test-model-status', () => {
       isValid: true,
     });
 
-    expect(ctx.ai.buildSystemSource).toBeCalledWith(mockInput.modelId);
-    expect(mockChatCompletion).toBeCalled();
+    expect(ctx.ai.buildSystemSource).toHaveBeenCalledWith(mockInput.modelId);
+    expect(mockChatCompletion).toHaveBeenCalled();
   });
 
   it('does not allow a non-admin user to test model', async () => {
@@ -74,8 +74,8 @@ describe('test-model-status', () => {
 
     await expect(caller.testModelStatus(mockInput)).rejects.toThrow(error);
 
-    expect(ctx.ai.buildSystemSource).not.toBeCalled();
-    expect(ctx.ai.buildUserSource).not.toBeCalled();
-    expect(mockChatCompletion).not.toBeCalled();
+    expect(ctx.ai.buildSystemSource).not.toHaveBeenCalled();
+    expect(ctx.ai.buildUserSource).not.toHaveBeenCalled();
+    expect(mockChatCompletion).not.toHaveBeenCalled();
   });
 });

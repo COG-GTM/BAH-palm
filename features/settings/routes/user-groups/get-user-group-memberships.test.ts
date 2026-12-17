@@ -101,7 +101,7 @@ describe('get-user-group-memberships route', () => {
       caller.getUserGroupMemberships({
         id: '6b54ffcd-c884-45c9-aa6e-57347f4cc156',
       })
-    ).rejects.toThrowError(mockError);
+    ).rejects.toThrow(mockError);
     expect(getUserGroupMemberships).not.toHaveBeenCalled();
   });
 });

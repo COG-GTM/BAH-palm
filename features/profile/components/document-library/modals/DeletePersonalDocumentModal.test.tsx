@@ -83,7 +83,7 @@ describe('DeletePersonalDocumentModal', () => {
     fireEvent.click(screen.getByText('Delete'));
 
     await waitFor(() => {
-      expect(mockDeleteDocument).toBeCalled();
+      expect(mockDeleteDocument).toHaveBeenCalled();
     });
 
     expect(notifications.show).toHaveBeenCalledWith({

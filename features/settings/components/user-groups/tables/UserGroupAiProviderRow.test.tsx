@@ -93,7 +93,7 @@ describe('UserGroupAiProviderRow', () => {
     fireEvent.click(switchComponent);
 
     await waitFor(() => {
-      expect(updateUserGroupAiProviders).toBeCalledWith({ userGroupId: mockUserGroupId, aiProviderId: mockAiProvider.id, enabled: !mockIsEnabled });
+      expect(updateUserGroupAiProviders).toHaveBeenCalledWith({ userGroupId: mockUserGroupId, aiProviderId: mockAiProvider.id, enabled: !mockIsEnabled });
       expect(notifications.show).not.toHaveBeenCalled();
     });
   });
@@ -113,7 +113,7 @@ describe('UserGroupAiProviderRow', () => {
     fireEvent.click(switchComponent);
 
     await waitFor(() => {
-      expect(updateUserGroupAiProviders).toBeCalledWith({ userGroupId: mockUserGroupId, aiProviderId: mockAiProvider.id, enabled: !mockIsEnabled });
+      expect(updateUserGroupAiProviders).toHaveBeenCalledWith({ userGroupId: mockUserGroupId, aiProviderId: mockAiProvider.id, enabled: !mockIsEnabled });
       expect(notifications.show).toHaveBeenCalledWith({
         id: 'update-user-group-ai-providers-failed',
         title: 'Failed to Update',

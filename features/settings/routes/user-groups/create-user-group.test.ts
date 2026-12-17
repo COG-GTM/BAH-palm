@@ -51,7 +51,7 @@ describe('addUserGroupRoute', () => {
       mockReturnValue
     );
 
-    expect(ctx.auditor.createAuditRecord).toBeCalledWith({
+    expect(ctx.auditor.createAuditRecord).toHaveBeenCalledWith({
       outcome: 'SUCCESS',
       description: `User ${mockCurrentUser.name} created a user group with label ${mockInput.label}`,
       event: 'CREATE_USER_GROUP',
@@ -66,8 +66,8 @@ describe('addUserGroupRoute', () => {
       Unauthorized('You do not have permission to create a user group')
     );
 
-    expect(createUserGroup).not.toBeCalled();
-    expect(ctx.auditor.createAuditRecord).toBeCalledWith({
+    expect(createUserGroup).not.toHaveBeenCalled();
+    expect(ctx.auditor.createAuditRecord).toHaveBeenCalledWith({
       outcome: 'WARN',
       description: `User ${mockCurrentUser.name} attempted to create a user group with label ${mockInput.label} but lacked permissions`,
       event: 'CREATE_USER_GROUP',
@@ -86,8 +86,8 @@ describe('addUserGroupRoute', () => {
       'Error creating user group'
     );
 
-    expect(createUserGroup).toBeCalledWith(mockInput);
-    expect(ctx.auditor.createAuditRecord).toBeCalledWith({
+    expect(createUserGroup).toHaveBeenCalledWith(mockInput);
+    expect(ctx.auditor.createAuditRecord).toHaveBeenCalledWith({
       outcome: 'ERROR',
       description: `User ${mockCurrentUser.name} failed to create a user group with label ${mockInput.label}: Error creating user group`,
       event: 'CREATE_USER_GROUP',

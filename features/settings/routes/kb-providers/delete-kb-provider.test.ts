@@ -27,7 +27,7 @@ describe('deleteKbProviderRoute', () => {
 
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.deleteKbProvider(input)).resolves.toEqual(mockReturnValue);
-    expect(deleteKbProvider).toBeCalledWith(input.id);
+    expect(deleteKbProvider).toHaveBeenCalledWith(input.id);
   });
 
   it('should throw an error if user is not an admin', async () => {
@@ -37,6 +37,6 @@ describe('deleteKbProviderRoute', () => {
       Forbidden('You do not have permission to access this resource')
     );
 
-    expect(deleteKbProvider).not.toBeCalled();
+    expect(deleteKbProvider).not.toHaveBeenCalled();
   });
 });

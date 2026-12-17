@@ -73,8 +73,8 @@ describe('EditKbProviderForm', () => {
     it('disables submit button if form is not dirty and prevents submission', async () => {
       const { getByRole } = renderComponent();
       expect(getByRole('button', { name: 'Save Changes' })).toBeDisabled();
-      expect(setFormCompleted).not.toBeCalled();
-      expect(updateKbProvider).not.toBeCalled();
+      expect(setFormCompleted).not.toHaveBeenCalled();
+      expect(updateKbProvider).not.toHaveBeenCalled();
     });
 
     it('sets form completed to true on cancel', async () => {
@@ -179,8 +179,8 @@ describe('EditKbProviderForm', () => {
           fireEvent.change(getByLabelText('API Endpoint'), { target: { value: newApiEndpoint } });
           await userEvent.click(getByRole('button', { name: 'Save Changes' }));
           await waitFor(() => {
-            expect(setFormCompleted).toBeCalled();
-            expect(updateKbProvider).toBeCalledWith(formSubmissionValues);
+            expect(setFormCompleted).toHaveBeenCalled();
+            expect(updateKbProvider).toHaveBeenCalledWith(formSubmissionValues);
           });
           break;
       }
@@ -214,8 +214,8 @@ describe('EditKbProviderForm', () => {
       await userEvent.click(getByRole('button', { name: 'Save Changes' }));
 
       await waitFor(() => {
-        expect(updateKbProvider).toBeCalledWith(formSubmissionValues);
-        expect(setFormCompleted).not.toBeCalled();
+        expect(updateKbProvider).toHaveBeenCalledWith(formSubmissionValues);
+        expect(setFormCompleted).not.toHaveBeenCalled();
         expect(notifications.show).toHaveBeenCalledWith({
           id: 'update-kb-provider-failure',
           title: 'Failed to Update Knowledge Base Provider',

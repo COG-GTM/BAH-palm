@@ -39,8 +39,8 @@ describe('deleteDocument', () => {
       mockDeleteDocumentReturn
     );
 
-    expect(getDocument).toBeCalledWith(mockInput);
-    expect(deleteDocument).toBeCalledWith(mockInput);
+    expect(getDocument).toHaveBeenCalledWith(mockInput);
+    expect(deleteDocument).toHaveBeenCalledWith(mockInput);
   });
 
   it('should throw error if user is not the owner', async () => {
@@ -57,7 +57,7 @@ describe('deleteDocument', () => {
     );
     expect(logger.error).toHaveBeenCalled();
 
-    expect(getDocument).toBeCalledWith(mockInput);
-    expect(deleteDocument).not.toBeCalled();
+    expect(getDocument).toHaveBeenCalledWith(mockInput);
+    expect(deleteDocument).not.toHaveBeenCalled();
   });
 });

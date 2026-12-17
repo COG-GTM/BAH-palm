@@ -67,7 +67,7 @@ describe('update-ai-provider', () => {
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.updateAiProvider(mockInput)).resolves.toEqual({ provider: mockUpdatedProvider });
 
-    expect(updateAiProvider).toBeCalledWith({
+    expect(updateAiProvider).toHaveBeenCalledWith({
       id: mockInput.id,
       label: mockInput.label,
       apiEndpoint: mockInput.apiEndpoint,
@@ -90,6 +90,6 @@ describe('update-ai-provider', () => {
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.updateAiProvider(mockInput)).rejects.toThrow(error);
 
-    expect(updateAiProvider).not.toBeCalled();
+    expect(updateAiProvider).not.toHaveBeenCalled();
   });
 });

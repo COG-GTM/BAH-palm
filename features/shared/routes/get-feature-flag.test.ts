@@ -28,13 +28,13 @@ describe('getFeatureFlag', () => {
     expect(await getFeatureFlag(testFeature)).toStrictEqual({
       isFeatureOn: true,
     });
-    expect(isFeatureOn).toBeCalledWith(testFeature);
+    expect(isFeatureOn).toHaveBeenCalledWith(testFeature);
   });
 
   it('should return false if the feature is not enabled', async () => {
     expect(await getFeatureFlag(testFeature)).toStrictEqual({
       isFeatureOn: false,
     });
-    expect(isFeatureOn).toBeCalledWith(testFeature);
+    expect(isFeatureOn).toHaveBeenCalledWith(testFeature);
   });
 });

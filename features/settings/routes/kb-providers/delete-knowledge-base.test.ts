@@ -29,7 +29,7 @@ describe('deleteKnowledgeBaseRoute', () => {
     await expect(caller.deleteKnowledgeBase(mockInput)).resolves.toEqual(
       mockOutput
     );
-    expect(deleteKnowledgeBase).toBeCalledWith(mockInput.id);
+    expect(deleteKnowledgeBase).toHaveBeenCalledWith(mockInput.id);
   });
 
   it('should throw an error if user is not an admin', async () => {
@@ -44,6 +44,6 @@ describe('deleteKnowledgeBaseRoute', () => {
       mockError
     );
 
-    expect(deleteKnowledgeBase).not.toBeCalled();
+    expect(deleteKnowledgeBase).not.toHaveBeenCalled();
   });
 });

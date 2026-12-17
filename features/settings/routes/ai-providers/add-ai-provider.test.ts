@@ -94,7 +94,7 @@ describe('add-ai-provider', () => {
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.addAiProvider(mockInput)).rejects.toThrow(error);
 
-    expect(createProvider).not.toBeCalled();
+    expect(createProvider).not.toHaveBeenCalled();
   });
 
   it('should throw an error when the DAL throws an error', async () => {

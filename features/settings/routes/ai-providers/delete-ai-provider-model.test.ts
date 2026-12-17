@@ -31,8 +31,8 @@ describe('deleteAiProviderModelRoute', () => {
     await expect(caller.deleteAiProviderModel(input)).resolves.toEqual(
       mockReturnValue
     );
-    expect(deleteAiProviderModelDal).toBeCalledWith(input.modelId);
-    expect(updateSystemConfigDefaultModel).toBeCalledWith();
+    expect(deleteAiProviderModelDal).toHaveBeenCalledWith(input.modelId);
+    expect(updateSystemConfigDefaultModel).toHaveBeenCalledWith();
   });
 
   it('should throw error if user is not an admin', async () => {
@@ -41,6 +41,6 @@ describe('deleteAiProviderModelRoute', () => {
       TRPCError
     );
 
-    expect(deleteAiProviderModelDal).not.toBeCalled();
+    expect(deleteAiProviderModelDal).not.toHaveBeenCalled();
   });
 });

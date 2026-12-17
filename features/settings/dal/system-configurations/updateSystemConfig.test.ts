@@ -265,7 +265,7 @@ describe('updateSystemConfig', () => {
     await expect(
       updateSystemConfig(SystemConfigFields.SystemMessage, systemMessage)
     ).rejects.toThrow('Error updating System Config');
-    expect(logger.error).toBeCalledWith('Error updating System Config', error);
+    expect(logger.error).toHaveBeenCalledWith('Error updating System Config', error);
   });
 
   it('should handle database update errors', async () => {

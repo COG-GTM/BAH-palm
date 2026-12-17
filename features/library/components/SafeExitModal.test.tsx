@@ -30,13 +30,13 @@ describe('SafeExitModal', () => {
   it('calls onLeave', () => {
     const { getByText } = renderSafeExitModal(true);
     fireEvent.click(getByText('Yes, Leave'));
-    expect(onLeave).toBeCalled();
+    expect(onLeave).toHaveBeenCalled();
   });
 
   it('calls onCancel', () => {
     const { getByText } = renderSafeExitModal(true);
     fireEvent.click(getByText('Cancel'));
-    expect(onCancel).toBeCalled();
+    expect(onCancel).toHaveBeenCalled();
   });
 });
 

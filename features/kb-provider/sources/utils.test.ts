@@ -99,6 +99,6 @@ describe('mergeKbProviderConfig', () => {
       apiKey: 'input-api-key',
     };
 
-    expect(() => mergeKbProviderConfig(existingConfig, inputConfig, -1 as KbProviderType)).toThrowError('Invalid input config');
+    expect(() => mergeKbProviderConfig(existingConfig, inputConfig, -1 as KbProviderType)).toThrow('Invalid input config');
   });
 });

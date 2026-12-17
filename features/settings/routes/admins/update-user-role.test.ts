@@ -114,7 +114,7 @@ describe('updateUserRole route', () => {
     const caller = settingsRouter.createCaller(ctx);
     await expect(caller.updateUserRole({ id: mockTargetedUser.id, role: UserRole.Admin })).rejects.toThrow('Error updating user role');
 
-    expect(ctx.auditor.createAuditRecord).toBeCalledWith({
+    expect(ctx.auditor.createAuditRecord).toHaveBeenCalledWith({
       outcome: 'ERROR',
       description: `${mockCurrentUser.name} failed to update user role of ${mockTargetedUser.name} from ${mockTargetedUser.role} to ${UserRole.Admin}: ${mockPrismaError.message}`,
       event: 'MODIFY_USER_ROLE',
