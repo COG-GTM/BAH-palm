@@ -60,7 +60,10 @@ describe('getUserGroupsAsLead route', () => {
     (getUserGroupsAsLead as jest.Mock).mockRejectedValue(rejectedError);
 
     const caller = settingsRouter.createCaller(ctx);
-    await expect(caller.getUserGroupsAsLead()).rejects.toThrow(rejectedError.message);
+    await expect(caller.getUserGroupsAsLead()).rejects.toMatchObject({
+      message: rejectedError.message,
+      cause: rejectedError,
+    });
 
     expect(getUserGroupsAsLead).toHaveBeenCalled();
   });
