@@ -88,7 +88,7 @@
     "@testing-library/react": "^16.2.0",
     "@testing-library/user-event": "^14.6.1",
     "@types/formidable": "^3.4.5",
-    "@types/jest": "^29.5.14",
+    "@types/jest": "^30.0.0",
     "@types/node": "^20.0.0",
     "@types/pdf-parse": "^1.1.5",
     "@types/react": "^19.0.10",

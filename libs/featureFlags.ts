@@ -25,8 +25,8 @@
  * If you want to verify that `isFeatureOn` was called a number of times, or with a specific feature, you can
  * also import it with the above import statement then use either of the following:
  * ```
- * expect(isFeatureOn).toBeCalledTimes(1);
- * expect(isFeatureOn).toBeCalledWith(features.example);
+ * expect(isFeatureOn).toHaveBeenCalledTimes(1);
+ * expect(isFeatureOn).toHaveBeenCalledWith(features.example);
  *
  * No additional steps will be required to test code that calls `isFeatureOn` directly.
  */
